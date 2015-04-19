@@ -27,16 +27,16 @@ Was das Spielsetting anbelangt, so ist weder eine genaue geographische noch eine
 
 Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass Spiel bedingt durch eine dunkle, düstere Atmosphäre, sowohl visuell als auch auditiv beim Spieler ein Gefühl der permanenten Angst und Anspannung hervorrufen soll. So soll beim Spieler, wenn er von einer feindlich gesinnten Person entdeckt wurde ein Gefühl des ertappt sein auftreten und der Spieler, bedingt durch die Aufnahme der Verfolgung durch die feindliche Person ein Gefühl der Hast entstehen. Trotz der Möglichkeit des Versteckens in Schatten soll der Spieler nicht das Gefühl haben, dass er in diesen gänzlich unsichtbar ist und von den feindlichen Personen nicht aufgefunden werden könnte. Der Look des Spiels ist an die Spiele der Thief-Reihe angelehnt,  insbesondere aber an die Doom3-Modifikation ["Dark Mod"](http://www.thedarkmod.com/main/) , zu welcher nachfolgend Bilder angefügt sind.
 ***
-![Dungeon](http://1.f.ix.de/imagine/swvz-programme/NSmCeLSLF2UdL5YPiCKFuINEchc/content/The-Dark-Mod.jpg)
+![Dungeon](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_1.jpg)
 Dungeon
 ***
-![Kammer](http://www.netupd8.com/w8img/2jg2o37.jpg)
+![Kammer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_2.jpg)
 Kammer
 ***
-![Gang](http://s01.riotpixels.net/data/d8/1d/d81dae4d-8d8b-4fd0-af6b-6a5ca99dd8b1.jpg/screenshot.dark-mod.1920x1200.2014-03-02.19.jpg)
+![Gang](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_3.jpg)
 Gang
 ***
-![Zimmer](http://s01.riotpixels.net/data/0d/96/0d964e91-c35e-4cd7-b783-25cd2db1e82d.jpg/screenshot.dark-mod.1920x1200.2014-03-02.4.jpg)
+![Zimmer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_4.jpg)
 Zimmer
 ***
 
@@ -69,3 +69,11 @@ Empfohlene Anforderungen:
 |Grafikkarte   |NVIDIA GeForce GTX 960 / ATI Radeon HD R9-280X   |
 |Sound   |DirectX 11 - kompatibel   |
 |Sonstige   |Installation von .NET 4 Framework   |
+
+# Game Play
+## Kernmechanik
+![Kernmechanik](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/CoreMechanic.png)
+
+## Spielobjekte
+
+Kernmechanik
