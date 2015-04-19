@@ -1,3 +1,4 @@
+# Überblick
 ## Design Verlauf
 |Versionsnummer   |Änderungen   |Author   |
 |---|---|---|
@@ -38,3 +39,21 @@ Gang
 ![Zimmer](http://s01.riotpixels.net/data/0d/96/0d964e91-c35e-4cd7-b783-25cd2db1e82d.jpg/screenshot.dark-mod.1920x1200.2014-03-02.4.jpg)
 Zimmer
 ***
+
+# Zielgruppe
+## Zielgruppenanalyse
+Das Spiel ist für erfahrene Spieler im Alter von mindestens 16 Jahren vorgesehen, welche das Genre des Action-Adventures bevorzugen.
+## Plattform
+Das Spiel wird für Windows 8 entwickelt.
+## Systemanforderungen
+Minimalanforderungen:
+
+|Komponente   |Beschreibung   |
+|---|---|
+|Prozessor   |2,2 GHz Dual Core Prozessor   |
+|RAM   |2GB   |
+|Speicherplatz   |4GB   |
+|Grafikkarten-RAM   |512MB   |
+|Grafikkarte   |NVIDIA GeForce GTX 650 / ATI Radeon HD 6850   |
+|Sound   |DirectX 11 - kompatibel   |
+|Sonstige   |Installation von .NET 4 Framework   |
