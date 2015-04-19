@@ -33,7 +33,7 @@ Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass Spiel
 
 [Gang](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_3.jpg)
 
-[Zimmer]https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_4.jpg)
+[Zimmer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_4.jpg)
 
 # Zielgruppe
 ## Zielgruppenanalyse
@@ -73,6 +73,20 @@ Kernmechanik
 
 ## Spielobjekte
 ### Level 1
+##### Vorlagen
+[Canalisation_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_1.JPG)
+
+[Canalisation_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_2.JPG)
+
+[Canalisation_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_3.JPG)
+
+[Prison_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_1.JPG)
+
+[Prison_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_2.JPG)
+
+[Prison_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_3.JPG)
+
+[Prison_4](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.JPG)
 
 #### Objekte
 |Gegenstände|   |Figuren|
@@ -95,6 +109,11 @@ Kernmechanik
 ||||
 
 ### Level 2
+##### Vorlagen
+[Catacombs_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_1.JPG)
+[Catacombs_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_2.JPG)
+[Keys](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/keys.png)
+
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
@@ -116,6 +135,8 @@ Kernmechanik
 ||||
 
 ### Level 3
+##### Vorlagen
+[Emerald](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Emerald.JPG)
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
@@ -137,6 +158,11 @@ Kernmechanik
 ||||
 
 ### Level 4
+##### Vorlagen
+[Cathedral_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_1.JPG)
+[Cathedral_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_2.JPG)
+[Cathedral_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_3.JPG)
+
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
