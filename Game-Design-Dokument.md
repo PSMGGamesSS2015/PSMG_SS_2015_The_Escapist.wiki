@@ -26,23 +26,14 @@ Die Spielmechanik besteht aus Elementen der Bewegung, wie Laufen, Schleichen, Du
 Was das Spielsetting anbelangt, so ist weder eine genaue geographische noch eine genaue zeitliche Eingrenzung möglich, da es sich in unserem Spiel um eine fiktive Welt handelt. Merkmale dieser Umgebung sind mittelalterliches Flair, welches durch Steampunk und diverse Fantasy-Elemente geprägt ist. Bedingt durch das starke mittelalterliche Flair sind Szenerien wie eine Burg, ein Hof, oder eine Kathedrale angedacht. Diese Szenerien werden von Figuren bewacht, die dem Spieler feindlich gesinnt sind. Diese Figuren sind sowohl menschlichen / organischen, als auch rein fiktivem Ursprungs. Auf seiner Flucht wird der Spieler vielen feindlichen Figuren, aber auch einigen wenigen freundlich gesinnten Personen begegnen.
 
 Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass Spiel bedingt durch eine dunkle, düstere Atmosphäre, sowohl visuell als auch auditiv beim Spieler ein Gefühl der permanenten Angst und Anspannung hervorrufen soll. So soll beim Spieler, wenn er von einer feindlich gesinnten Person entdeckt wurde ein Gefühl des ertappt sein auftreten und der Spieler, bedingt durch die Aufnahme der Verfolgung durch die feindliche Person ein Gefühl der Hast entstehen. Trotz der Möglichkeit des Versteckens in Schatten soll der Spieler nicht das Gefühl haben, dass er in diesen gänzlich unsichtbar ist und von den feindlichen Personen nicht aufgefunden werden könnte. Der Look des Spiels ist an die Spiele der Thief-Reihe angelehnt,  insbesondere aber an die Doom3-Modifikation ["Dark Mod"](http://www.thedarkmod.com/main/) , zu welcher nachfolgend Bilder angefügt sind.
-***
-![Dungeon](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_1.jpg)
 
-Dungeon
-***
-![Kammer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_2.jpg)
+[Dungeon](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_1.jpg)
 
-Kammer
-***
-![Gang](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_3.jpg)
+[Kammer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_2.jpg)
 
-Gang
-***
-![Zimmer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_4.jpg)
+[Gang](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_3.jpg)
 
-Zimmer
-***
+![Zimmer]https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_4.jpg)
 
 # Zielgruppe
 ## Zielgruppenanalyse
