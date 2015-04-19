@@ -269,3 +269,18 @@ Das ganze riecht nach einer üblen Verschwörung, der es jetzt zu entkommen gilt
 |Verschiedenes|Usability / Testing  |Christoph Herbert (Chris-shari) / Marlene Bauer (mbthebtr)   |
 |Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
 
+## Projektplan
+|Woche   |Task   |Issue Nummer   | erledigt?
+|---|---|---|---|
+|KW16   |Einlesen in Unity Tutorials   |[#4](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/4)   |   |
+|KW17   |Erzeugung Prototyp   |[#1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/1)   |   |
+|KW17   |Erzeugung GameDesign-Dokument   |[#5](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/5)   |   |
+|KW17   |Erzeugung von Definition of Dome   |[#7](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/7)   |   |
+|KW17   |Implementierung einfacher KI   |[#10](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/10)   |   |
+|KW17   |Erzeugung von Levelsets   |[#13](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/13)   |   |
+|KW17   |Erstellung von PP-Folien f. Sprint Review #01   |[#14](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/14)   |   |
+|KW17   |Seitliche Bewegung des Avatars   |[#8](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/8)   |   |
+|KW19   |Animation des Avatars   |[#12](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/12)   |   |
+|unbegrenzt   |Erzeugung Backlog   |[#3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/3)   |   |
+|unbegrenzt   |Interaktion Spielumgebung   |[#11](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/11)   |   |
+|unbegrenzt   |Erzeugung Spielobjekte   |[#9](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/issues/9)   |   |
