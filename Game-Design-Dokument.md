@@ -57,3 +57,15 @@ Minimalanforderungen:
 |Grafikkarte   |NVIDIA GeForce GTX 650 / ATI Radeon HD 6850   |
 |Sound   |DirectX 11 - kompatibel   |
 |Sonstige   |Installation von .NET 4 Framework   |
+
+Empfohlene Anforderungen:
+
+|Komponente   |Beschreibung   |
+|---|---|
+|Prozessor   |2,6GHz Quad Core Prozessor   |
+|RAM   |4GB   |
+|Speicherplatz   |4GB   |
+|Grafikkarten-RAM   |1GB   |
+|Grafikkarte   |NVIDIA GeForce GTX 960 / ATI Radeon HD R9-280X   |
+|Sound   |DirectX 11 - kompatibel   |
+|Sonstige   |Installation von .NET 4 Framework   |
