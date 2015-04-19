@@ -117,8 +117,8 @@ Kernmechanik
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
-||||
-||||
+|||[Skeleton](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/skeleton.png)|
+|||[Zombie](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/zombie.png)|
 ||||
 ||||
 ||||
@@ -137,12 +137,13 @@ Kernmechanik
 ### Level 3
 ##### Vorlagen
 [Emerald](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Emerald.JPG)
+
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
-||||
-||||
-||||
+|||[Skeleton](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/skeleton.png)|
+|||[Skeleton_King](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/skeleton_king.jpg)|
+|||[Zombie](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/zombie.png)|
 ||||
 ||||
 ||||
@@ -160,15 +161,17 @@ Kernmechanik
 ### Level 4
 ##### Vorlagen
 [Cathedral_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_1.JPG)
+
 [Cathedral_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_2.JPG)
+
 [Cathedral_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_3.JPG)
 
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
-||||
-||||
-||||
+|||[Occultist](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/occultist.jpg)|
+|||[Fantasy_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/fantasy_1.jpg)|
+|||[Fantasy_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/fantasy_2.jpg)|
 ||||
 ||||
 ||||
@@ -192,7 +195,7 @@ Beschreiben Sie  nun exakt, wie das Regelwerk funktioniert bzw. wie die Objekte 
 * Verlustbedingungen:			Spieler stirbt, bedingt durch Mangel an Leben
 
 ## Controls
-Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WSAD / Pfeiltastensteuerung bewegt er sich durch das Spiel.
+Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WASD / Pfeiltastensteuerung bewegt er sich durch das Spiel.
 Zudem kann mittels drücken der Taste E / Return mit Objekten interagiert werden.
 
 ## Spielmodi
