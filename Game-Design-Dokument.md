@@ -1,4 +1,14 @@
 ## Design Verlauf
+|Versionsnummer   |Änderungen   |Author   |
+|---|---|---|
+|0.1   |Erstes Game Design   |Martin Dechant   |
+|0.2   |Gänzliche Ausschmückung aller Bereiche |Benedikt Hierl   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
 
 ## Vision Statement
 
