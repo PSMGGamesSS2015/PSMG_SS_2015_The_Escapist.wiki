@@ -221,3 +221,18 @@ Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
 ## Handlungsverlauf
 ## Spielwelt
 
+# Management
+## Aufgabenverteilung
+|Bereich   |Aufgabe   |Verantwortlicher   |
+|---|---|---|
+|3D   |Animation   | Daniel Hecht (Daniel192)   |
+|3D   |Objekterstellung   |Marlene Bauer (Mbthebtr)   |
+|3D   |Erstellung v. Levelsets   |Benedikt Hierl (C0rvus)   |
+|Coding   |Spielerbewegung   |Christoph Herbert (Chris-shari)   |
+|Coding   |Umgebungsinteraktion   |Julien Wachter (Julien-ur)   |
+|Coding   |Künstliche Intelligenz   |Tobias Zirngibl (Toby3011)   |
+|GameDesign   |"Story telling"   |Chirstoph Herbert (Chris-shari)   |
+|GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur)   |
+|Verschiedenes|Usability / Testing  |Christoph Herbert (Chris-shari) / Marlene Bauer (mbthebtr)   |
+|Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
+
