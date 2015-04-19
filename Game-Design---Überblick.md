@@ -1,0 +1,19 @@
+# Überblick
+
+## Design Verlauf
+
+## Vision Statement
+
+### Game Design Logline
+Ein zu Unrecht inhaftierter Gefangener versucht mittels Verstecken im Dunkeln und den Einsatz von Umgebungsobjekten aus seinem Gefängnis zu entkommen.
+
+### Zusammenfassung des Game Design
+Die Geschichte von „The Escapist“ handelt von einem Häftling der zu Unrecht inhaftiert wurde und dessen Vollstreckung naht. Um seiner Hinrichtung zu entkommen bricht er aus seiner Gefängniszelle aus und bahnt sich den Weg in die Freiheit. Hierbei ist er allerlei Gefahren ausgesetzt und begegnet vielen feindseligen Zeitgenossen, die es zu umgehen gilt. Das Spiel ist in der Art gegenüber anderen Spielen einzigartig, als dass es nicht versucht in altgewohnter Manier alle Hindernisse mittels Waffengewalt und Präsenz zu beseitigen, wie es beispielsweise ein Serious Sam tut, sondern indem Konfrontationen mit feindlichen Figuren tunlichst vermieden werden müssen.
+
+So ist es nicht gestattet Waffen einsetzen, sondern der Spieler muss gezielt, durch die Anwendung von (leisen) Bewegungsmustern, der Nutzung von Schatten und Umgebungsobjekten versuchen Hindernissen und feindlichen Spielfiguren aus dem Weg zu gehen. Er muss sich permanent über seine getroffenen Bewegungsmuster und (Fehl-)Entscheidungen bewusst sein. So sind beispielsweise schnelle, oder springende Bewegungen auf hartem Untergrund nicht empfehlenswert, da hierbei Lärm erzeugt werden würde, was feindliche Charaktere (wie z.B. Wachen) hellhörig und nach der Ursache des Geräuschs nachgehen lässt. Bewegungen auf Holz oder Stein verhalten sich anders als Bewegungen auf Moos oder Schnee.
+
+Die Spielmechanik besteht aus Elementen der Bewegung, wie Laufen, Schleichen, Ducken und Elementen der Interaktion mit Umgebungsobjekten. Bedingt durch die Unterteilung des Spielgeschehens in schlauchartige Level erlangt der Spieler einen Fortschritt wenn er lebendig den nächsten Level erreicht. Kernmechanik des Spiels ist das Schleichen, die abgeleitete sekundäre Mechanik ist die Interaktion mit der Umgebung, wie dem Lösen von Rätseln.  Der Spieler wird also am ehesten das Ende eines Levels erreichen, wenn er sich leise bewegt und im Dunkeln bleibt, gemäß der Devise „Lauern, beobachten, umgehen“.
+
+Was das Spielsetting anbelangt, so ist weder eine genaue geographische noch eine genaue zeitliche Eingrenzung möglich, da es sich in unserem Spiel um eine fiktive Welt handelt. Merkmale dieser Umgebung sind mittelalterliches Flair, welches durch Steampunk und diverse Fantasy-Elemente geprägt ist. Bedingt durch das starke mittelalterliche Flair sind Szenerien wie eine Burg, ein Hof, oder eine Kathedrale angedacht. Diese Szenerien werden von Figuren bewacht, die dem Spieler feindlich gesinnt sind. Diese Figuren sind sowohl menschlichen / organischen, als auch rein fiktivem Ursprungs. Auf seiner Flucht wird der Spieler vielen feindlichen Figuren, aber auch einigen wenigen freundlich gesinnten Personen begegnen.
+
+Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass Spiel bedingt durch eine dunkle, düstere Atmosphäre, sowohl visuell als auch auditiv beim Spieler ein Gefühl der permanenten Angst und Anspannung hervorrufen soll. So soll beim Spieler, wenn er von einer feindlich gesinnten Person entdeckt wurde ein Gefühl des ertappt sein auftreten und der Spieler, bedingt durch die Aufnahme der Verfolgung durch die feindliche Person ein Gefühl der Hast entstehen. Trotz der Möglichkeit des Versteckens in Schatten soll der Spieler nicht das Gefühl haben, dass er in diesen gänzlich unsichtbar ist und von den feindlichen Personen nicht aufgefunden werden könnte. Der Look des Spiels ist an die Spiele der Thief-Reihe angelehnt,  insbesondere aber an die Doom3-Modifikation „Dark Mod“, zu welcher nachfolgend Bilder angefügt sind.
