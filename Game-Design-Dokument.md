@@ -219,7 +219,40 @@ Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
 # Spielwelt
 ## Spielcharaktere
 ## Handlungsverlauf
+Toryg findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr.Er kennt nur seinen Namen und weiß, dass er nicht die Person ist, für die er gehalten wird.
+Das ganze riecht nach einer üblen Verschwörung, der es jetzt zu entkommen gilt.
 ## Spielwelt
+### Level 1
+* Dunkles, muffiges Verließ , welches der Hauptprotagonist durch Befolgung des vorgesehenen Spielfortgangs verlässt und sich nach Befreiung in der stinkenden Kanalisation wieder findet und in ein Rohr hinabstürzt
+* Hauptaugenmerk: Gestein, Beton, Stahl, Wasser, etwas Stroh im Verließ, Fenster mit Gitterstäben
+* Farbschema: Grau/Braun/Schwarz
+* Sound: je nach Boden, außerdem Handlung des Akteurs beachten, begleitende düstere Hintergrundmusik
+
+### Level 2
+* Nach Tauchgang in Kloake findet sich Akteur in großer Kammer voller stinkendem, knöchelhohen Wasser wieder, überall treiben Knochen und Totenköpfe
+* Schwache Beleuchtung durch brennende Fackeln an Mauer -> umgeben hohes Tor
+* Tor wird mittels Steinrätsel geöffnet
+* Anschließend düstere, enge Katakomben, Verfolgung von drei finsteren Skeletten mit goldenen Schlüssel und verschiedenen Symbolen, welche ebenfalls das passende Schlüsselloch umgeben
+* Skelette werden durch Trittfallen in Falltüren befördert und goldene Schlüssel bleiben liegen
+* Hauptaugenmerk: Gestein, Mauern, Moos, Wasser, Totenköpfe, Knochen, Rätselwand, gigantisches Tor, Skelette, Moos, hölzerne Falltür, Stufen die Fallen auslösen
+* Farbschema: Grau, Braun, Schwarz, Gold,  Weiß für Skelettteile
+* Sound: je nach Boden, außerdem Handlung des Akteurs beachten, begleitende düstere Hintergrundmusik, aneinander schlagende Skelettteile beachten, Verrutschen von Steinen an Tor, Toröffnung, Auslöser der Fallen beachten, Knarzen der Falltüre, Fallgeräusch von Skelett, Schlüssel erhalt sollte einen speziellen Sound haben, evtl. nach erfolgreichem Einsetzen der Schlüssel "Belohnungssound"
+
+### Level 3
+* Trifft anschließend auf furchteinflösenden Skelettkönig innerhalb der Katakomben mit entsprechendem Hinweis -> Rätsel!
+* Muss drei Edelsteine finden, trotz ständiger Verfolgung von Zombies -> Schleichen rettet hier Leben!
+* Nach Einsatz von Edelsteinen in Befestigung versinkt Wand im Boden und führt zu steinernem Aufzug
+* Hauptaugenmerk : Edelsteine, Zombies, Mauern, Wände, Fackeln, Skelettkönig, Dialog
+* Farbschema: Grau, Braun, Weiß, Edelstein, Zombies,
+* Sound: je nach Boden, Warngeräusch bei zu nahem Zombie, Dialoguntermalung von Skelettkönig, Einsatz der Kristalle, hintergrundmusik, aufzuggeräusch
+
+### Level 4
+* Aufzug endet in mysteriöser, eindrucksvoller Kathedrale, wo Toryg Okkulte beim Ritual stört und diese sofort die Verfolgung durch das verworrene Ganglabyrinth der Kathedrale aufnehmen
+* Durch Fackelschalter können Wände hochgezogen oder versenkt werden -> Symbole an Wand beachten und Verfolger ausschalten
+* Nach richtigem Weg endet Toryg im Freien
+* Hauptaugenmerk: Kathedrale mit purpur und Gold, Edelsteinen, Wandteppichen, Flaggen, Kelchen, Kronleuchtern etc. Marmor
+* Farbschema: gold, weiß, purpur, silber, marmor
+* Sound: spannende, nervöse Hintergrundmusik, spezieller Ton bei Ritualstörung, Fackelschalter, versinkende Wände bzw. hochschnellende Wände -> wichtig: befreiende Musik bei Erreichung des Ausgangs, evtl. blinzeln und grelles Licht
 
 # Management
 ## Aufgabenverteilung
