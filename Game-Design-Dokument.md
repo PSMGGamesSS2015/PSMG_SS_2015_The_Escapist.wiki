@@ -85,12 +85,82 @@ Kernmechanik
 #### Objekte
 |Gegenstände|   |Figuren|
 |---|---|---|
-|Schotter   |   |Wache 1   |
-|Gefängnisstäbe   |   |Wache 2   |
-|Wurzeln   |   ||
-|Kanalisationselemente   |   ||
-|Rohre   |   ||
-|Kanalisationsdeckel   |   ||
+||||
+||||
+||||
+||||
+||||
+||||
 
+#### Ressourcen
+|Platzhalter_1|   |Platzhalter_2|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
 
-## Ressourcen
+### Level 2
+#### Objekte
+|Gegenstände|   |Figuren|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
+
+#### Ressourcen
+|Platzhalter_1|   |Platzhalter_2|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
+
+### Level 3
+#### Objekte
+|Gegenstände|   |Figuren|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
+
+#### Ressourcen
+|Platzhalter_1|   |Platzhalter_2|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
+
+### Level 4
+#### Objekte
+|Gegenstände|   |Figuren|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
+
+#### Ressourcen
+|Platzhalter_1|   |Platzhalter_2|
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
