@@ -28,15 +28,19 @@ Was das Spielsetting anbelangt, so ist weder eine genaue geographische noch eine
 Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass Spiel bedingt durch eine dunkle, düstere Atmosphäre, sowohl visuell als auch auditiv beim Spieler ein Gefühl der permanenten Angst und Anspannung hervorrufen soll. So soll beim Spieler, wenn er von einer feindlich gesinnten Person entdeckt wurde ein Gefühl des ertappt sein auftreten und der Spieler, bedingt durch die Aufnahme der Verfolgung durch die feindliche Person ein Gefühl der Hast entstehen. Trotz der Möglichkeit des Versteckens in Schatten soll der Spieler nicht das Gefühl haben, dass er in diesen gänzlich unsichtbar ist und von den feindlichen Personen nicht aufgefunden werden könnte. Der Look des Spiels ist an die Spiele der Thief-Reihe angelehnt,  insbesondere aber an die Doom3-Modifikation ["Dark Mod"](http://www.thedarkmod.com/main/) , zu welcher nachfolgend Bilder angefügt sind.
 ***
 ![Dungeon](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_1.jpg)
+
 Dungeon
 ***
 ![Kammer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_2.jpg)
+
 Kammer
 ***
 ![Gang](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_3.jpg)
+
 Gang
 ***
 ![Zimmer](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/image_4.jpg)
+
 Zimmer
 ***
 
@@ -74,6 +78,19 @@ Empfohlene Anforderungen:
 ## Kernmechanik
 ![Kernmechanik](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/CoreMechanic.png)
 
-## Spielobjekte
-
 Kernmechanik
+
+## Spielobjekte
+### Level 1
+#### Objekte
+|Gegenstände|   |Figuren|
+|---|---|---|
+|Schotter   |   |Wache 1   |
+|Gefängnisstäbe   |   |Wache 2   |
+|Wurzeln   |   ||
+|Kanalisationselemente   |   ||
+|Rohre   |   ||
+|Kanalisationsdeckel   |   ||
+
+
+## Ressourcen
