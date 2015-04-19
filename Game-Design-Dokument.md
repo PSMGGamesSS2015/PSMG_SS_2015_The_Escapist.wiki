@@ -66,7 +66,7 @@ Empfohlene Anforderungen:
 
 |Komponente   |Beschreibung   |
 |---|---|
-|Prozessor   |2,6GHz Quad Core Prozessor   |
+|Prozessor   |2,6 GHz Quad Core Prozessor   |
 |RAM   |4GB   |
 |Speicherplatz   |4GB   |
 |Grafikkarten-RAM   |1GB   |
@@ -164,3 +164,60 @@ Kernmechanik
 ||||
 ||||
 ||||
+
+## Regelwerk
+Beschreiben Sie  nun exakt, wie das Regelwerk funktioniert bzw. wie die Objekte des Spiels miteinander verknüpft sind. Nehmen Sie dazu Bezug auf die im Kurs angesprochenen Kernelemente. 
+
+## Gewinnbedingungen
+* Gewinnbedingungen (Level bedingt):	Erreichen des Levelendes, lebend
+* Gewinnbedingungen (gesamt):		Erreichen des finalen Levelendes
+* Verlustbedingungen:			Spieler stirbt, bedingt durch Mangel an Leben
+
+## Controls
+Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WSAD / Pfeiltastensteuerung bewegt er sich durch das Spiel.
+Zudem kann mittels drücken der Taste E / Return mit Objekten interagiert werden.
+
+## Spielmodi
+Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
+* Leicht: Spieler hält viele Treffer aus
+* Normal: Spieler hält normal viele Treffer aus
+* Schwer: Spieler hält wenige Treffer aus
+
+## Levels
+### Level 1
+* Spieler erwacht in Gefängniszelle (Einsatz von Post-Processing in Unity)
+* Unternehmen von Ausbruchversuch, durch Entfernen loser Steine in Gefängniswand / Verbiegen der Gefängnisstäbe
+* Anschließende Flucht durch Gewirr von Kombinationen aus Höhlen und Kanalisationsabschnitten
+* Kleine Jump’n’Run / Klettereinlagen
+* Kanalisationsabschnitte
+* Hierbei wagemutiger Sprung in die Tiefe mit Taucheinlage
+
+### Level 2
+* Wird aus Kanalisation zu unterirdischen Katakomben gespült
+* Avatar findet sich in großer Kammer wieder (Totenköpfe am Boden)
+* Großes Tor muss mittels Rätsel geöffnet werden (Steine drehen)
+* Avatar findet sich in unterirdischem  Tunnelsystem wieder, wobei er auf 3 Skelette trifft, die Schlüssel bei sich tragen
+* Schlüssel werden benötigt um nächstes Level zu erreichen
+* Skelette können mittels Falltüren ausgeschalten werden, die der Avatar auslösen muss (durch Trittfallen), die Schlüssel werden hierbei von den Skeletten fallen gelassen
+* Hat der Avatar alle drei Schlüssel, müssen diese in eine Wand mit entspre-chenden Schlüssellöchern nach Symbolen eingesetzt werden (Herz, Stern, Kreis an Schlüssel und Stein mit Schlüsselloch an Mauer)
+
+### Level 3
+* Avatar trifft den Skelettkönig, welcher im folgenden Hinweis gibt (und sich danach in Luft auflöst) :
+** Rätsel: „rechts ist nicht rechtschaffend, wenn links nicht bevorzugt, ohne Mitte bist du verloren.“
+* Das Rätsel wird in der Art gelöst, als dass der Avatar drei Edelsteine finden muss, welche es in der richtigen Reihenfolge an Öffnungen in der Wand einsetzen gilt. (Mitte – links – rechts)
+** Avatar wird auf der Suche nach den Edelsteinen von Skeletten und Untoten verfolgt.
+* Hierbei wird ein Aufzug ausgelöst der ihn in das vierte Level bringt
+
+### Level 4
+* Avatar wird durch Aufzug zu einer Kathedrale befördert
+* Hierbei Unterbrechung von okkultem Ritual
+* Verfolgung von Ritual-Teilnehmer durch ein Labyrinth innerhalb der Kathedrale
+** Mithilfe von Hebeln (Fackeln) kann die Tunnelrichtung beeinflusst und die Verfolger abgehängt werden
+** Um Verwirrungen beim Spieler zu vermeiden -> Kennzeichnung der Wände mit Symboliken
+* Nach erfolgreicher Abhängung gelangt der Avatar in die Freiheit
+
+# Spielwelt
+## Spielcharaktere
+## Handlungsverlauf
+## Spielwelt
+
