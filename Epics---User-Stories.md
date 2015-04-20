@@ -1,0 +1,37 @@
+###  Hauptfeatures
+* Als Spieler möchte ich das Spiel starten können
+ * Indem ich im Menü auf "Neues Spiel" klicke
+ * Und dabei einen Ladebildschirm sehe
+
+* Als Spieler möchte ich das aktuelle Spiel abbrechen und ein neues starten
+ * Indem ich im Menü auf "Neues Spiel" klicke
+
+* Als Spieler möchte ich in einem beliebigen Level starten können
+ * Indem ich ein Passwort eingebe um zum entsprechenden Level zu gelangen
+
+* Als Spieler möchte ich mich bewegen können
+ * Vorwärts (W-Taste / Pfeil-Vorne-Taste)
+ * Rückwärts (S-Taste / Pfeil-Hinten-Taste)
+ * Seitwärts (A-&D-Taste / Pfeil-Links & Pfeil-Rechts-Taste)
+ * Springen (Leertaste)
+ * Schleichen (STRG links)
+
+* Als Spieler möchte ich mit meiner Umgebung interagieren können
+ * Verstecken in den Schatten
+ * Objekte benützen
+ * Mit NPCs reden
+ * Fallen auslösen
+
+* Als Spieler möchte ich Leben verlieren können
+ * Indem ich von einem Gegner getroffen werden
+ * Indem ich Fallschaden erleide
+
+* Als Spieler möchte ich sterben können
+ * Wenn ich entsprechend oft von einem Gegner getroffen werde
+ * In Abhängigkeit des Schwierigkeitsgrades
+
+* Als Spieler möchte ich mein Leben sehen
+ * In Form von einer Lebensbaranzeige
+
+* Als Spieler möchte ich den Grad meines Versteckens sehen
+ * In Form einer Baranzeige
