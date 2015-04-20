@@ -198,7 +198,7 @@ Der Avatar kann sich in seiner Umgebung bewegen. Hierbei kann er folgende Aktion
 
 Der Avatar verliert einen Lebenspunkt, wenn er
 * von einem Gegner getroffen wurde
-* eine Höhenüberschreitung von je 3 Blendereinheiten begeht
+* eine Höhenüberschreitung von je 3 Blendereinheiten begeht (gilt nicht, wenn er auf Wasser trifft)
 
 Der Avatar stirbt, wenn er
 * 7 Mal von einem gegnerischen Angriff getroffen wurde (leichter Schwierigkeitsgrad)
