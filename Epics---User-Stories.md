@@ -3,7 +3,7 @@
  * Indem ich im Menü auf "Neues Spiel" klicke
  * Und dabei einen Ladebildschirm sehe
 
-* Als Spieler möchte ich das aktuelle Spiel abbrechen und ein neues starten
+* Als Spieler möchte ich das aktuelle Spiel abbrechen und ein neues starten können
  * Indem ich im Menü auf "Neues Spiel" klicke
 
 * Als Spieler möchte ich in einem beliebigen Level starten können
@@ -18,7 +18,7 @@
 
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
  * Verstecken in den Schatten
- * Objekte benützen
+ * Objekte benützen / aufsammeln
  * Mit NPCs reden
  * Fallen auslösen
 
@@ -28,6 +28,7 @@
 
 * Als Spieler möchte ich sterben können
  * Wenn ich entsprechend oft von einem Gegner getroffen werde
+ * Wenn ich zu tief gefallen bin
  * In Abhängigkeit des Schwierigkeitsgrades
 
 * Als Spieler möchte ich mein Leben sehen
@@ -35,3 +36,25 @@
 
 * Als Spieler möchte ich den Grad meines Versteckens sehen
  * In Form einer Baranzeige
+
+* Als Spieler möchte ich Gegner begegnen
+ * Wachen
+ * Fantasy-Wesen
+ * Robotern
+
+* Als Spieler möchte ich Rätsel lösen
+ * Indem ich Objekte benutze
+ * Indem ich Gegner indirekt beseitige
+
+### Extra Features
+* Als Spieler möchte ich die Spieleinstellungen ändern können
+ * Lautstärke
+ * Helligkeit
+ * Auflösung
+
+* Als Spieler möchte ich das Spiel im Vollbild-Modus spielen können
+ * Drücken einer Taste
+ * Einstellen im Optionsmenü
+
+* Als Spieler möchte ich die Steuerung ändern können
+ * Durch Definierung im Optionsmenü
