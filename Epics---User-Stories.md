@@ -16,6 +16,9 @@
  * Springen (Leertaste)
  * Schleichen (STRG links)
 
+* Als Spieler möchte ich mich umsehen können
+ * Implementierung von Umsicht mittels relativer Mausposition
+
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
  * Verstecken in den Schatten
  * Objekte benützen / aufsammeln
