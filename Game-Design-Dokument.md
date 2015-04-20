@@ -187,7 +187,55 @@ Kernmechanik
 ||||
 
 ## Regelwerk
-Beschreiben Sie  nun exakt, wie das Regelwerk funktioniert bzw. wie die Objekte des Spiels miteinander verknüpft sind. Nehmen Sie dazu Bezug auf die im Kurs angesprochenen Kernelemente. 
+### Spielfigur
+Der Avatar kann sich in seiner Umgebung bewegen. Hierbei kann er folgende Aktionen ausführen:
+* Vorwärts / rückwärts / seitwärts gehen
+* Springen
+* Schleichen
+* Verstecken (in Schatten)
+* Objekte benützen
+* Mit NPCs interagieren
+
+Der Avatar verliert einen Lebenspunkt, wenn er
+* von einem Gegner getroffen wurde
+* eine Höhenüberschreitung von je 3 Blendereinheiten begeht
+
+Der Avatar stirbt, wenn er
+* 7 Mal von einem gegnerischen Angriff getroffen wurde (leichter Schwierigkeitsgrad)
+* 4 Mal von einem gegnerischen Angriff getroffen wurde (normaler Schwierigkeitsgrad)
+* 2 Mal von einem gegnerischen Angriff getroffen wurde (harter Schwierigkeitsgrad)
+
+Der Spieler kann keinerlei Waffen einsetzen. Auch kann das Benützen von, in der Gegend verteilten Objekten, keinen Tod bei feindlichen Spielfiguren herbeiführen (wie z.B. das Schmeißen von Objekten auf Spielfiguren)
+
+### Gegnerische Figuren
+Gegnerische Figuren können sich ebenfalls in ihrer Umgebung bewegen und folgende Aktionen ausführen:
+* Gehen / Patroullieren
+* Rennen / Verfolgen
+* Geräuschen nachgehen
+* Spieler entdecken
+* Angreifen
+
+Gegnerische Figuren sterben, wenn sie
+* in Fallen gelockt werden (Trittfallen / Bodenklappen)
+
+### NPCs
+NPCs befinden sich an stationären Orten, können sich nicht bewegen und unterliegen folgenden Aktionen:
+* Reden
+
+### Objekte
+Objekte unterliegen folgenden Interaktionen:
+* Liegen
+* Einsammeln
+* Verwenden
+
+Objekte sind nicht zerstörbar.
+
+### Level
+Ein Level ist gilt als erfolgreich beendet, wenn
+* das Levelende erfolgreich erreicht wurde
+
+Mit Erreichen des Levelendes wird der nächste Level geladen.
+Wird der Endlevel beendet gilt das Spiel als durchgespielt.
 
 ## Gewinnbedingungen
 * Gewinnbedingungen (Level bedingt):	Erreichen des Levelendes, lebend
