@@ -207,6 +207,12 @@ Der Avatar stirbt, wenn er
 
 Der Spieler kann keinerlei Waffen einsetzen. Auch kann das Benützen von, in der Gegend verteilten Objekten, keinen Tod bei feindlichen Spielfiguren herbeiführen (wie z.B. das Schmeißen von Objekten auf Spielfiguren)
 
+Ein Verstecken im Schatten unterliegt folgenden Regeln:
+* Dunkelheitsgrad 70% - 100% : Spieler wird nicht erkannt
+* Dunkelheitsgrad 69% - 40% : Spieler wird eher erkannt
+* Dunkelheitsgrad 0 - 39% : Spieler wird immer erkannt
+Das Verstecken im Schatten unterliegt natürlich auch der Nähe zum jeweiligen Gegnertyp und zuvor abgegebenen Geräuschen. Eine Definition dessen ist, in Anbetracht des momentanen Projektstands, nicht möglich.
+
 ### Gegnerische Figuren
 Gegnerische Figuren können sich ebenfalls in ihrer Umgebung bewegen und folgende Aktionen ausführen:
 * Gehen / Patroullieren
