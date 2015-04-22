@@ -1,14 +1,4 @@
 ###  Hauptfeatures
-* Als Spieler möchte ich das Spiel starten können
- * Indem ich im Menü auf "Neues Spiel" klicke
- * Und dabei einen Ladebildschirm sehe
-
-* Als Spieler möchte ich das aktuelle Spiel abbrechen und ein neues starten können
- * Indem ich im Menü auf "Neues Spiel" klicke
-
-* Als Spieler möchte ich in einem beliebigen Level starten können
- * Indem ich ein Passwort eingebe um zum entsprechenden Level zu gelangen
-
 * Als Spieler möchte ich mich bewegen können
  * Vorwärts (W-Taste / Pfeil-Vorne-Taste)
  * Rückwärts (S-Taste / Pfeil-Hinten-Taste)
@@ -19,35 +9,47 @@
 * Als Spieler möchte ich mich umsehen können
  * Implementierung von Umsicht mittels relativer Mausposition
 
+* Als Spieler möchte ich den Grad meines Versteckens sehen
+ * In Form einer Textanzeige
+
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
  * Verstecken in den Schatten
  * Objekte benützen / aufsammeln
- * Mit NPCs reden
- * Fallen auslösen
-
-* Als Spieler möchte ich Leben verlieren können
- * Indem ich von einem Gegner getroffen werden
- * Indem ich Fallschaden erleide
-
-* Als Spieler möchte ich sterben können
- * Wenn ich entsprechend oft von einem Gegner getroffen werde
- * Wenn ich zu tief gefallen bin
- * In Abhängigkeit des Schwierigkeitsgrades
+* Fallen auslösen
 
 * Als Spieler möchte ich mein Leben sehen
- * In Form von einer Lebensbaranzeige
+ * In Form von pulsierender Bildschirmanzeige
 
-* Als Spieler möchte ich den Grad meines Versteckens sehen
- * In Form einer Baranzeige
+
+***
+
 
 * Als Spieler möchte ich Gegner begegnen
  * Wachen
  * Fantasy-Wesen
  * Robotern
 
+* Als Spieler möchte ich Leben verlieren können
+ * Indem ich von einem Gegner getroffen werden
+
+
+* Als Spieler möchte ich sterben können
+ * Wenn ich zweimal innerhalb kurzer Zeit von einem Gegner getroffen wurde
+ * In Abhängigkeit des gewählten Schwierigkeitsgrads
+
 * Als Spieler möchte ich Rätsel lösen
  * Indem ich Objekte benutze
  * Indem ich Gegner indirekt beseitige
+
+* Als Spieler möchte ich das Spiel starten können
+ * Indem ich im Menü auf "Neues Spiel" klicke
+ * Und dabei einen Ladebildschirm sehe
+
+* Als Spieler möchte ich in einem beliebigen Level starten können
+ * Indem ich ein Passwort eingebe um zum entsprechenden Level zu gelangen
+
+* Als Spieler möchte ich das aktuelle Spiel abbrechen und ein neues starten können
+ * Indem ich im Menü auf "Neues Spiel" klicke
 
 ### Extra Features
 * Als Spieler möchte ich die Spieleinstellungen ändern können
@@ -61,3 +63,6 @@
 
 * Als Spieler möchte ich die Steuerung ändern können
  * Durch Definierung im Optionsmenü
+
+
+
