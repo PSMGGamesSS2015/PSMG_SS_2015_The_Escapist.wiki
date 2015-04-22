@@ -1,3 +1,5 @@
+Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteigend priorisiert. Was an erster Stelle steht muss als allererstes implementiert werden.
+
 ###  Hauptfeatures
 * Als Spieler möchte ich mich bewegen können
  * Vorwärts (W-Taste / Pfeil-Vorne-Taste)
