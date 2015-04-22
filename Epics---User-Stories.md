@@ -3,6 +3,7 @@
  * Vorwärts (W-Taste / Pfeil-Vorne-Taste)
  * Rückwärts (S-Taste / Pfeil-Hinten-Taste)
  * Seitwärts (A-&D-Taste / Pfeil-Links & Pfeil-Rechts-Taste)
+ * Lehnen (Q- / E - Taste)
  * Springen (Leertaste)
  * Schleichen (STRG links)
 
