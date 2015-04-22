@@ -72,6 +72,8 @@ Empfohlene Anforderungen:
 Kernmechanik
 
 ## Spielobjekte
+### Ressourcen
+Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigkeitsgrades)
 ### Level 1
 ##### Vorlagen
 [Canalisation_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_1.JPG)
@@ -89,76 +91,68 @@ Kernmechanik
 [Prison_4](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.jpg)
 
 #### Objekte
-|Gegenstände|   |Figuren|
-|---|---|---|
-||||
-||||
-||||
-||||
-||||
-||||
+* Haarnadel
+* Gitter
+* Geröll (Füllobjekte f. Levelsets)
+* Folterwerkzeug
+* Schemel
+* Tisch
+* Lebensmittel (Käselaib, Wurst)
+* Besteck
+* Kerzen
+* Strohballen
+* Holztüre (mit Guckloch)
+* Gittertüren
+* Sicherungskasten
 
-#### Ressourcen
-|Platzhalter_1|   |Platzhalter_2|
-|---|---|---|
-||||
-||||
-||||
-||||
-||||
-||||
+#### Figuren
+* Wachen (betrunken)
+* Superwache (nicht betrunken)
 
 ### Level 2
 ##### Vorlagen
 [Catacombs_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_1.jpg)
+
 [Catacombs_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_2.jpg)
-[Keys](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/keys.png)
 
 #### Objekte
-|Gegenstände|   |Figuren|
-|---|---|---|
-|||[Skeleton](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/skeleton.png)|
-|||[Zombie](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/zombie.png)|
-||||
-||||
-||||
-||||
+Wäscheraum:
+* Waschbrett
+* Waschzuber
+* Wäschehaufen
+* Wäscheleine
+* Waschbecken
+* Rohre
+* Seifenstück
+* Abflussgitter
+***
+Kanalisation:
+* Rundgitter
+* Schotter
+***
+Katakomben:
+* Särge (geschlossen / offen)
+* Knochen / Gebeine
+* Opferbeigaben
+* Alchemie-Utensilien
+* Alchemie-Tisch
+* Stromgeneratoren
+***
+Maschinenraum:
+* Maschinen
+* Generatoren
+* Zahnräder
+* Überwachungskameras
 
-#### Ressourcen
-|Platzhalter_1|   |Platzhalter_2|
-|---|---|---|
-||||
-||||
-||||
-||||
-||||
-||||
+#### Figuren
+* Kanalisationstroll
+* Ratten
+* Okkultisten
+* Roboter
+
+
 
 ### Level 3
-##### Vorlagen
-[Emerald](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Emerald.JPG)
-
-#### Objekte
-|Gegenstände|   |Figuren|
-|---|---|---|
-|||[Skeleton](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/skeleton.png)|
-|||[Skeleton_King](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/skeleton_king.jpg)|
-|||[Zombie](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/zombie.png)|
-||||
-||||
-||||
-
-#### Ressourcen
-|Platzhalter_1|   |Platzhalter_2|
-|---|---|---|
-||||
-||||
-||||
-||||
-||||
-||||
-
-### Level 4
 ##### Vorlagen
 [Cathedral_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_1.jpg)
 
@@ -167,45 +161,38 @@ Kernmechanik
 [Cathedral_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_3.jpg)
 
 #### Objekte
-|Gegenstände|   |Figuren|
-|---|---|---|
-|||[Occultist](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/occultist.jpg)|
-|||[Fantasy_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/fantasy_1.jpg)|
-|||[Fantasy_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/monsters/fantasy_2.jpg)|
-||||
-||||
-||||
+Innenhof:
+* Brunnen
+* Bäume
+* Sträucher
+* Großes Tor
+* Straßenlaternen
+***
+Kathedrale:
+* Altar
+* Kerzenständer
+* Gebetsbänke
+* Religiöse Symbole
+* Bücher
+* Buchschränke
 
-#### Ressourcen
-|Platzhalter_1|   |Platzhalter_2|
-|---|---|---|
-||||
-||||
-||||
-||||
-||||
-||||
+#### Figuren:
+Okkultisten
 
 ## Regelwerk
 ### Spielfigur
-Der Avatar kann sich in seiner Umgebung bewegen. Hierbei kann er folgende Aktionen ausführen:
+Die Protagonistin kann sich in ihrer Umgebung bewegen. Hierbei kann sie folgende Aktio-nen ausführen:
 * Vorwärts / rückwärts / seitwärts gehen
+* Nach links / rechts lehnen (um Ecken sehen)
 * Springen
 * Schleichen
 * Verstecken (in Schatten)
 * Objekte benützen
-* Mit NPCs interagieren
 
-Der Avatar verliert einen Lebenspunkt, wenn er
-* von einem Gegner getroffen wurde
-* eine Höhenüberschreitung von je 3 Blendereinheiten begeht (gilt nicht, wenn er auf Wasser trifft)
+Die Protagonistin besitzt zwei Lebenspunkte und verliert einen Lebenspunkt, wenn sie von einem Gegner getroffen wurde.
+Sie stirbt, wenn sie von einem Gegner zwei Mal innerhalb kurzer Zeit getroffen wurde. Nach dem ersten Treffer darf die Spielfigur eine gewisse Zeit nicht getroffen werden, um schließ-lich zu regenerieren. Dieses Zeitintervall unterscheidet sich je nach Schwierigkeitsgrad, je höher der Schwierigkeitsgrad, desto länger das Zeitintervall.
+Der Spieler kann keinerlei Waffen einsetzen. Auch kann das Benutzen von in der Gegend verteilten Objekten keinen Tod bei feindlichen Spielfiguren herbeiführen (wie z.B. das Wer-fen von Objekten auf Spielfiguren).
 
-Der Avatar stirbt, wenn er
-* 7 Mal von einem gegnerischen Angriff getroffen wurde (leichter Schwierigkeitsgrad)
-* 4 Mal von einem gegnerischen Angriff getroffen wurde (normaler Schwierigkeitsgrad)
-* 2 Mal von einem gegnerischen Angriff getroffen wurde (harter Schwierigkeitsgrad)
-
-Der Spieler kann keinerlei Waffen einsetzen. Auch kann das Benützen von, in der Gegend verteilten Objekten, keinen Tod bei feindlichen Spielfiguren herbeiführen (wie z.B. das Schmeißen von Objekten auf Spielfiguren)
 
 Ein Verstecken im Schatten unterliegt folgenden Regeln:
 * Dunkelheitsgrad 70% - 100% : Spieler wird nicht erkannt
