@@ -194,13 +194,14 @@ Sie stirbt, wenn sie von einem Gegner zwei Mal innerhalb kurzer Zeit getroffen w
 Der Spieler kann keinerlei Waffen einsetzen. Auch kann das Benutzen von in der Gegend verteilten Objekten keinen Tod bei feindlichen Spielfiguren herbeiführen (wie z.B. das Wer-fen von Objekten auf Spielfiguren).
 
 
+### Verstecken von Spielfigur
 Ein Verstecken im Schatten unterliegt folgenden Regeln:
 * Dunkelheitsgrad 70% - 100% : Spieler wird nicht erkannt
 * Dunkelheitsgrad 69% - 40% : Spieler wird eher erkannt
 * Dunkelheitsgrad 0 - 39% : Spieler wird immer erkannt
-Das Verstecken im Schatten unterliegt natürlich auch der Nähe zum jeweiligen Gegnertyp und zuvor abgegebenen Geräuschen. Eine Definition dessen ist, in Anbetracht des momentanen Projektstands, nicht möglich.
+Das Verstecken im Schatten unterliegt natürlich auch der Nähe zum jeweiligen Gegnertyp, seinem Wahrnehmungsvermögen und zuvor, durch den Spieler, abgegebenen Geräuschen.
 
-### Gegnerische Figuren
+### Gegner
 Gegnerische Figuren können sich ebenfalls in ihrer Umgebung bewegen und folgende Aktionen ausführen:
 * Gehen / Patroullieren
 * Rennen / Verfolgen
@@ -208,27 +209,23 @@ Gegnerische Figuren können sich ebenfalls in ihrer Umgebung bewegen und folgend
 * Spieler entdecken
 * Angreifen
 
-Gegnerische Figuren sterben, wenn sie
-* in Fallen gelockt werden (Trittfallen / Bodenklappen)
-
-### NPCs
-NPCs befinden sich an stationären Orten, können sich nicht bewegen und unterliegen folgenden Aktionen:
-* Reden
+Gegnerische Figuren können nicht sterben.
+Eine Ausnahme stellt der Endboss im letzten Level dar, welcher mittels Interaktion mit der Umgebung indirekt getötet werden kann.
 
 ### Objekte
 Objekte unterliegen folgenden Interaktionen:
 * Liegen
 * Einsammeln
+* Benutzen
 * Verwenden
 
 Objekte sind nicht zerstörbar.
 
 ### Level
 Ein Level ist gilt als erfolgreich beendet, wenn
-* das Levelende erfolgreich erreicht wurde
+* Der Ende eines Levels erfolgreich erreicht wurde
 
-Mit Erreichen des Levelendes wird der nächste Level geladen.
-Wird der Endlevel beendet gilt das Spiel als durchgespielt.
+Mit Erreichen des Endes eines Levels wird der nächste Level geladen. Wird der letzte Level erfolgreich beendet, gilt das Spiel als durchgespielt und gewonnen.
 
 ## Gewinnbedingungen
 * Gewinnbedingungen (Level bedingt):	Erreichen des Levelendes, lebend
@@ -236,85 +233,49 @@ Wird der Endlevel beendet gilt das Spiel als durchgespielt.
 * Verlustbedingungen:			Spieler stirbt, bedingt durch Mangel an Leben
 
 ## Controls
-Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WASD / Pfeiltastensteuerung bewegt er sich durch das Spiel.
-Zudem kann mittels drücken der Taste E / Return mit Objekten interagiert werden.
+Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WASD / Pfeiltastensteue-rung bewegt er sich durch das Spiel.
+Zudem kann mittels drücken der Taste Return mit Objekten interagiert werden.
+Mittels Drücken der Taste Q und E kann sich der Spieler seitlich lehnen, um seitlich zu spähen. Mit STRG kann der Spieler schleichen und sich geduckt fortbewegen, LEFT STRG lässt den Spieler laufen.
 
 ## Spielmodi
 Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
-* Leicht: Spieler hält viele Treffer aus
-* Normal: Spieler hält normal viele Treffer aus
-* Schwer: Spieler hält wenige Treffer aus
+* Leicht:	Kurzes Regenationsintervall
+* Normal:	Normales Regenerationsintervall
+* Schwer:	Stark verlangsamtes Regenerationsintervall
+
 
 ## Levels
 ### Level 1
-* Spieler erwacht in Gefängniszelle (Einsatz von Post-Processing in Unity)
-* Unternehmen von Ausbruchversuch, durch Entfernen loser Steine in Gefängniswand / Verbiegen der Gefängnisstäbe
-* Anschließende Flucht durch Gewirr von Kombinationen aus Höhlen und Kanalisationsabschnitten
-* Kleine Jump’n’Run / Klettereinlagen
-* Kanalisationsabschnitte
-* Hierbei wagemutiger Sprung in die Tiefe mit Taucheinlage
+Protagonistin findet sich in Gefängniszelle wieder. Sie bricht mit Hilfe eines Dietrichs aus der Gefängniszelle aus und versucht den Gefängniswärtern zu entkommen. Diese sind allerdings - bedingt durch die Abendzeit - stark angetrunken und reaktionsträge. Ein wacher Wächter erwartet Sie am Levelende. Der Level wird beendet durch die Flucht in den Wäscheschacht.
 
 ### Level 2
-* Wird aus Kanalisation zu unterirdischen Katakomben gespült
-* Avatar findet sich in großer Kammer wieder (Totenköpfe am Boden)
-* Großes Tor muss mittels Rätsel geöffnet werden (Steine drehen)
-* Avatar findet sich in unterirdischem  Tunnelsystem wieder, wobei er auf 3 Skelette trifft, die Schlüssel bei sich tragen
-* Schlüssel werden benötigt um nächstes Level zu erreichen
-* Skelette können mittels Falltüren ausgeschalten werden, die der Avatar auslösen muss (durch Trittfallen), die Schlüssel werden hierbei von den Skeletten fallen gelassen
-* Hat der Avatar alle drei Schlüssel, müssen diese in eine Wand mit entspre-chenden Schlüssellöchern nach Symbolen eingesetzt werden (Herz, Stern, Kreis an Schlüssel und Stein mit Schlüsselloch an Mauer)
+In der Waschküche angekommen entdeckt die Protagonistin einen Durchgang für das Ab-wasser, welchem sie folgt. Anschließend findet sie sich in der Kanalisation wieder. Die Kanalisation wird von einem Kanalisationstroll und Ratten bewacht. Um zum nächsten Level zu gelangen muss die Protagonistin einen mit Fäkalien versetzen Durchgang sauber fluten. Hinter dem Durchgang befinden sich Katakomben, in welchem Okkultisten ihre Rituale und Experimente durchführen. An diesen vorbeigeschlichen, gelangt die Heldin in einen Maschi-nenraum, in welchem es einen Aufzug zu betätigen gilt, der sie in das dritte Level befördert.
 
 ### Level 3
-* Avatar trifft den Skelettkönig, welcher im folgenden Hinweis gibt (und sich danach in Luft auflöst) :
-** Rätsel: „rechts ist nicht rechtschaffend, wenn links nicht bevorzugt, ohne Mitte bist du verloren.“
-* Das Rätsel wird in der Art gelöst, als dass der Avatar drei Edelsteine finden muss, welche es in der richtigen Reihenfolge an Öffnungen in der Wand einsetzen gilt. (Mitte – links – rechts)
-** Avatar wird auf der Suche nach den Edelsteinen von Skeletten und Untoten verfolgt.
-* Hierbei wird ein Aufzug ausgelöst der ihn in das vierte Level bringt
-
-### Level 4
-* Avatar wird durch Aufzug zu einer Kathedrale befördert
-* Hierbei Unterbrechung von okkultem Ritual
-* Verfolgung von Ritual-Teilnehmer durch ein Labyrinth innerhalb der Kathedrale
-** Mithilfe von Hebeln (Fackeln) kann die Tunnelrichtung beeinflusst und die Verfolger abgehängt werden
-** Um Verwirrungen beim Spieler zu vermeiden -> Kennzeichnung der Wände mit Symboliken
-* Nach erfolgreicher Abhängung gelangt der Avatar in die Freiheit
+Im dritten Level angekommen gelangt die Protagonistin durch den Aufzug des Maschinen-raums in einem Innenhof voller Okkultisten. Dieser Innenhof beinhaltet ein großes Tor, den es mittels Einsetzen eines Symbols zu öffnen gilt. Um dieses Symbol zu finden muss sich die Protagonistin Ihren Weg durch eine Kathedrale bahnen, in welcher sie an einer erhöhten Stelle selbiges Symbol aufsammelt und durch Einsatz dessen in das Tor in die Freiheit gelangt.
 
 # Spielwelt
 ## Spielcharaktere
+### Spieler
+Gerlin findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr. Sie kennt nur ihren Namen und weiß, dass sie nicht die Person ist, für die sie gehalten wird. Ihr wurden alle Gegenstände abgenommen, die sie einst mit sich führte, bis auf eines – ihre Haarnadel. Dadurch, dass sie in einer Diebesgilde aufgewachsen ist, beherrscht sie das Handwerk der leisen Fortbewegung und des Öffnen von Schlössern mittels Haarnadeln.
+Nichtsdestoweniger riecht das Ganze nach einer üblen Verschwörung, der es jetzt zu ent-kommen gilt.
+
+### Wachen
+Sie sind gewöhnliche Wachen, welche von früh bis spät nichts zu tun haben. Dies veranlasst sie zu regem Alkoholkonsum, weshalb diese ihre Umgebung nicht immer gänzlich im Blick haben.
+
+### Kanalisationstroll
+Ein alter Troll, der einst dem Gefängnis entkommen ist und Okkultisten in die Hände kam, welche furchtbare Experimente an ihm durchführten.
+
+### Okkultisten
+Okkultisten gehören einer mystischen Sekte an, über die nicht viel bekannt ist. Über sie weiß man nur, dass sie ominöse Experimente durchführen und einem Anführer Untertan sind.
+
 ## Handlungsverlauf
-Toryg findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr.Er kennt nur seinen Namen und weiß, dass er nicht die Person ist, für die er gehalten wird.
-Das ganze riecht nach einer üblen Verschwörung, der es jetzt zu entkommen gilt.
+Gerlin wurde unberechtigterweise inhaftiert. Während ihrer Gefangennahme wurde sie ihrer Gegenstände beraubt und sie hat nur noch ihre Kleidung und eine Haarspange, die ihr nicht abgeknöpft wurde. Da sie in einer Diebesgilde aufgewachsen ist, beherrscht sie leise Bewegungsmuster und kann Schlösser knacken.
+Weil sie nicht weiß, warum sie gefangen genommen wurde und das Ganze nach einer üblen Verschwörung riecht, gilt es zu entkommen.
+Gerlin möchte nicht wissen, was die Umstände waren, wer der Kanalisationstroll und die Okkultisten sind, sie möchte einfach nur raus. Raus aus diesem Gefängnis, raus aus diesem Alptraum.
+Dass sie sich allerdings nicht leichtfüßig aus dem Gefängnis schleichen kann, merkt sie aller-dings schneller als ihr lieb ist …
 ## Spielwelt
-### Level 1
-* Dunkles, muffiges Verließ , welches der Hauptprotagonist durch Befolgung des vorgesehenen Spielfortgangs verlässt und sich nach Befreiung in der stinkenden Kanalisation wieder findet und in ein Rohr hinabstürzt
-* Hauptaugenmerk: Gestein, Beton, Stahl, Wasser, etwas Stroh im Verließ, Fenster mit Gitterstäben
-* Farbschema: Grau/Braun/Schwarz
-* Sound: je nach Boden, außerdem Handlung des Akteurs beachten, begleitende düstere Hintergrundmusik
-
-### Level 2
-* Nach Tauchgang in Kloake findet sich Akteur in großer Kammer voller stinkendem, knöchelhohen Wasser wieder, überall treiben Knochen und Totenköpfe
-* Schwache Beleuchtung durch brennende Fackeln an Mauer -> umgeben hohes Tor
-* Tor wird mittels Steinrätsel geöffnet
-* Anschließend düstere, enge Katakomben, Verfolgung von drei finsteren Skeletten mit goldenen Schlüssel und verschiedenen Symbolen, welche ebenfalls das passende Schlüsselloch umgeben
-* Skelette werden durch Trittfallen in Falltüren befördert und goldene Schlüssel bleiben liegen
-* Hauptaugenmerk: Gestein, Mauern, Moos, Wasser, Totenköpfe, Knochen, Rätselwand, gigantisches Tor, Skelette, Moos, hölzerne Falltür, Stufen die Fallen auslösen
-* Farbschema: Grau, Braun, Schwarz, Gold,  Weiß für Skelettteile
-* Sound: je nach Boden, außerdem Handlung des Akteurs beachten, begleitende düstere Hintergrundmusik, aneinander schlagende Skelettteile beachten, Verrutschen von Steinen an Tor, Toröffnung, Auslöser der Fallen beachten, Knarzen der Falltüre, Fallgeräusch von Skelett, Schlüssel erhalt sollte einen speziellen Sound haben, evtl. nach erfolgreichem Einsetzen der Schlüssel "Belohnungssound"
-
-### Level 3
-* Trifft anschließend auf furchteinflösenden Skelettkönig innerhalb der Katakomben mit entsprechendem Hinweis -> Rätsel!
-* Muss drei Edelsteine finden, trotz ständiger Verfolgung von Zombies -> Schleichen rettet hier Leben!
-* Nach Einsatz von Edelsteinen in Befestigung versinkt Wand im Boden und führt zu steinernem Aufzug
-* Hauptaugenmerk : Edelsteine, Zombies, Mauern, Wände, Fackeln, Skelettkönig, Dialog
-* Farbschema: Grau, Braun, Weiß, Edelstein, Zombies,
-* Sound: je nach Boden, Warngeräusch bei zu nahem Zombie, Dialoguntermalung von Skelettkönig, Einsatz der Kristalle, hintergrundmusik, aufzuggeräusch
-
-### Level 4
-* Aufzug endet in mysteriöser, eindrucksvoller Kathedrale, wo Toryg Okkulte beim Ritual stört und diese sofort die Verfolgung durch das verworrene Ganglabyrinth der Kathedrale aufnehmen
-* Durch Fackelschalter können Wände hochgezogen oder versenkt werden -> Symbole an Wand beachten und Verfolger ausschalten
-* Nach richtigem Weg endet Toryg im Freien
-* Hauptaugenmerk: Kathedrale mit purpur und Gold, Edelsteinen, Wandteppichen, Flaggen, Kelchen, Kronleuchtern etc. Marmor
-* Farbschema: gold, weiß, purpur, silber, marmor
-* Sound: spannende, nervöse Hintergrundmusik, spezieller Ton bei Ritualstörung, Fackelschalter, versinkende Wände bzw. hochschnellende Wände -> wichtig: befreiende Musik bei Erreichung des Ausgangs, evtl. blinzeln und grelles Licht
+Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitten, welche eine düstere Atmosphäre hervorrufen. Die Kombination von mittelalterlichen Elementen mit Steampunk-Facetten gibt dem Erscheinungsbild einen leicht skurrilen Touch. Generell ist die Welt trostlos und dreckig und vermittelt ein Gefühl der Melancholie und Hoffnungslosigkeit. Siehe hierzu Artwork zu den einzelnen Leveln.
 
 # Management
 ## Aufgabenverteilung
