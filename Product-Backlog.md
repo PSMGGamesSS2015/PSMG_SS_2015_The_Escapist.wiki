@@ -30,10 +30,11 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
 ***
 
 
-* Als Spieler möchte ich Gegner begegnen
+* Als Spieler möchte ich Gegnern begegnen
  * Wachen
- * Fantasy-Wesen
- * Robotern
+ * Okkultisten
+ * Ratten
+ * Einem Kanalisationstroll
 
 * Als Spieler möchte ich sterben können
  * Wenn ich zweimal innerhalb kurzer Zeit von einem Gegner getroffen wurde
