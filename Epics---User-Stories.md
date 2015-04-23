@@ -18,11 +18,13 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
  * Verstecken in den Schatten
  * Objekte benützen / aufsammeln
-* Fallen auslösen
+ * Fallen auslösen
 
 * Als Spieler möchte ich mein Leben sehen
  * In Form von pulsierender Bildschirmanzeige
 
+* Als Spieler möchte ich Leben verlieren können
+ * Indem ich von einem Gegner getroffen werden
 
 ***
 
@@ -31,10 +33,6 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
  * Wachen
  * Fantasy-Wesen
  * Robotern
-
-* Als Spieler möchte ich Leben verlieren können
- * Indem ich von einem Gegner getroffen werden
-
 
 * Als Spieler möchte ich sterben können
  * Wenn ich zweimal innerhalb kurzer Zeit von einem Gegner getroffen wurde
