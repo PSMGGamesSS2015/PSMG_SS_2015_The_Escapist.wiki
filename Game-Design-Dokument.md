@@ -4,7 +4,7 @@
 |---|---|---|
 |0.1   |Erstes Game Design   |Martin Dechant   |
 |0.2   |Gänzliche Ausschmückung aller Bereiche |Benedikt Hierl   |
-|   |   |   |
+|0.3   |Review und Korrektur   |Christoph Herbert   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
