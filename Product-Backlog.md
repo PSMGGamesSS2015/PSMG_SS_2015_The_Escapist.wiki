@@ -7,12 +7,13 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
  * Seitwärts (A-&D-Taste / Pfeil-Links & Pfeil-Rechts-Taste)
  * Lehnen (Q- / E - Taste)
  * Springen (Leertaste)
- * Schleichen (STRG links)
+ * Ducken (STRG links)
+ * Laufen (SHIFT links)
 
 * Als Spieler möchte ich mich umsehen können
  * Implementierung von Umsicht mittels relativer Mausposition
 
-* Als Spieler möchte ich den Grad meines Versteckens sehen
+* Als Spieler möchte ich sehen, ob ich versteckt bin
  * In Form einer Textanzeige
 
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
@@ -20,11 +21,11 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
  * Objekte benützen / aufsammeln
  * Fallen auslösen
 
-* Als Spieler möchte ich mein Leben sehen
- * In Form von pulsierender Bildschirmanzeige
+* Als Spieler möchte ich mein Leben nicht sehen
 
 * Als Spieler möchte ich Leben verlieren können
  * Indem ich von einem Gegner getroffen werden
+ * Dargestellt durch eingefärbten Bildschirm
 
 ***
 
