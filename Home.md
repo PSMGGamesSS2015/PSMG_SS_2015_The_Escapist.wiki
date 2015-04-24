@@ -1,1 +1,1 @@
-Informationsdiebstahl wird mit Prügelstrafe geahndet!
+Herzlich Willkommen!
