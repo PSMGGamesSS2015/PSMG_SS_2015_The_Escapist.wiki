@@ -5,7 +5,7 @@
 |0.1   |Erstes Game Design   |Martin Dechant   |
 |0.2   |Gänzliche Ausschmückung aller Bereiche |Benedikt Hierl   |
 |0.3   |Review und Korrektur   |Christoph Herbert   |
-|   |   |   |
+|0.4   |Überarbeitung und Feinschliff   |Benedikt Hierl   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
@@ -91,23 +91,26 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 [Prison_4](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.jpg)
 
 #### Objekte
-* Haarnadel
-* Gitter
-* Geröll (Füllobjekte f. Levelsets)
-* Folterwerkzeug
-* Schemel
-* Tisch
-* Lebensmittel (Käselaib, Wurst)
-* Besteck
-* Kerzen
-* Strohballen
-* Holztüre (mit Guckloch)
-* Gittertüren
-* Sicherungskasten
+|Objekt   |Bereits implementiert?|
+|---|---|
+|Haarnadel   |nein |
+|Gitter   |nein |
+|Geröll   |nein |
+|Folterwerkzeug   |nein |
+|Schemel   |nein |
+|Tisch   |nein |
+|Lebensmittel   |nein |
+|Besteck   |nein |
+|Kerzen   |nein |
+|Strohballen   |nein |
+|Holztüre |nein |
+|Sicherungskasten   |nein |
 
 #### Figuren
-* Wachen (betrunken)
-* Superwache (nicht betrunken)
+|Figur  |Bereits implementiert?|
+|---|---|
+|Wache (betrunken)|nein |
+|Superwache (nicht betrunken)  |nein |
 
 ### Level 2
 ##### Vorlagen
@@ -116,40 +119,43 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 [Catacombs_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_2.jpg)
 
 #### Objekte
-Wäscheraum:
-* Waschbrett
-* Waschzuber
-* Wäschehaufen
-* Wäscheleine
-* Waschbecken
-* Rohre
-* Seifenstück
-* Abflussgitter
-***
-Kanalisation:
-* Rundgitter
-* Schotter
-***
-Katakomben:
-* Särge (geschlossen / offen)
-* Knochen / Gebeine
-* Opferbeigaben
-* Alchemie-Utensilien
-* Alchemie-Tisch
-* Stromgeneratoren
-***
-Maschinenraum:
-* Maschinen
-* Generatoren
-* Zahnräder
-* Überwachungskameras
+|Objekt   |Bereits implementiert?|
+|---|---|
+|Wäscheraum  |----|
+|Waschbrett   |nein |
+|Waschzuber   |nein |
+|Wäschehaufen   |nein |
+|Wäscheleine   |nein |
+|Waschbecken   |nein |
+|Rohre   |nein |
+|Seifenstück   |nein |
+|Abflussgitter   |nein |
+|----|----|
+|Kanalisation|----|
+|Rundgitter|nein |
+|Schotter   |nein |
+|----|----|
+|Katakomben|----|
+|Särge (geschlossen / offen)|nein |
+|Knochen / Gebeine |nein |
+|Opferbeigaben|nein |
+|Alchemie-Utensilien |nein |
+|Alchemie-Tisch |nein |
+|Stromgeneratoren |nein |
+|----|----|
+|Maschinenraum|----|
+|Maschinen|nein |
+|Generatoren |nein |
+|Zahnräder |nein |
+|Überwachungskameras |nein |
 
 #### Figuren
-* Kanalisationstroll
-* Ratten
-* Okkultisten
-* Roboter
-
+|Figur  |Bereits implementiert?|
+|---|---|
+|Kanalisationstroll|nein |
+|Ratten|nein |
+|Okkultisten|nein |
+|Roboter|nein |
 
 
 ### Level 3
@@ -161,23 +167,33 @@ Maschinenraum:
 [Cathedral_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_3.jpg)
 
 #### Objekte
-Innenhof:
-* Brunnen
-* Bäume
-* Sträucher
-* Großes Tor
-* Straßenlaternen
-***
-Kathedrale:
-* Altar
-* Kerzenständer
-* Gebetsbänke
-* Religiöse Symbole
-* Bücher
-* Buchschränke
+|Objekt   |Bereits implementiert?|
+|---|---|
+|Innenhof  |----|
+|Brunnen|nein |
+|Baum   |nein |
+|Strauch   |nein |
+|Großes Tor   |nein |
+|Straßenlaternen   |nein |
+|---|---|
+|Kathedrahle|----|
+|Altar|nein |
+|Kerzenständer|nein |
+|Gebetsbänke|nein |
+|Religiöse Symbole|nein |
+|Bücher|nein |
+|Buchschränke|nein |
+|----|----|
+|Maschinenraum|----|
+|Maschinen|nein |
+|Generatoren |nein |
+|Zahnräder |nein |
+|Überwachungskameras |nein |
 
 #### Figuren:
-Okkultisten
+|Figur  |Bereits implementiert?|
+|---|---|
+|Okkultist|nein |
 
 ## Regelwerk
 ### Spielfigur
