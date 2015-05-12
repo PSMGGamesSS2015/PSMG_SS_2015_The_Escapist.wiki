@@ -93,16 +93,17 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 #### Objekte
 |Objekt   |Bereits implementiert?|
 |---|---|
-|Haarnadel   |nein |
-|Gitter   |nein |
+|Gitter m. Schloss   |nein |
+|Fässer    |nein |
 |Geröll   |nein |
-|Folterwerkzeug   |nein |
-|Schemel   |nein |
 |Tisch   |nein |
+|Schemel   |nein |
+|Strohballen   |nein |
+|Haarnadel  |nein |
+|Folterwerkzeug   |nein |
 |Lebensmittel   |nein |
 |Besteck   |nein |
 |Kerzen   |nein |
-|Strohballen   |nein |
 |Holztüre |nein |
 |Sicherungskasten   |nein |
 
