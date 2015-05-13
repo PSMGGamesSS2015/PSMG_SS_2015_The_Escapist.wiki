@@ -14,6 +14,7 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
  * Durch die Darstellung von patroullierenden Wachen
 
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
+ * Durch Drücken der linken Maustaste
  * Verstecken in den Schatten
  * Objekte benützen / aufsammeln
  * Fallen auslösen
