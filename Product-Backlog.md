@@ -1,34 +1,22 @@
 Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteigend priorisiert. Was an erster Stelle steht muss als allererstes implementiert werden.
 
-###  Hauptfeatures
-* Als Spieler möchte ich mich bewegen können
- * Vorwärts (W-Taste / Pfeil-Vorne-Taste)
- * Rückwärts (S-Taste / Pfeil-Hinten-Taste)
- * Seitwärts (A-&D-Taste / Pfeil-Links & Pfeil-Rechts-Taste)
- * Lehnen (Q- / E - Taste)
- * Springen (Leertaste)
- * Ducken (STRG links)
- * Laufen (SHIFT links)
+* Als Spieler möchte ich sehen, ob ich versteckt bin
+ * In Form einer Textanzeige
+ * Auf gradueller Basis der Dunkelheit (0% - 100%)
 
 * Als Spieler möchte ich mich umsehen können
  * Implementierung von Umsicht mittels relativer Mausposition
 
-* Als Spieler möchte ich sehen, ob ich versteckt bin
- * In Form einer Textanzeige
+* Als Spieler möchte ich mich selbst sehen, wenn ich nach unten blicke
+
+* Als Spieler möchte ich ein eine angenehme Levelatmosphäre
+ * Durch die Darstellung von Objekten
+ * Durch die Darstellung von patroullierenden Wachen
 
 * Als Spieler möchte ich mit meiner Umgebung interagieren können
  * Verstecken in den Schatten
  * Objekte benützen / aufsammeln
  * Fallen auslösen
-
-* Als Spieler möchte ich mein Leben nicht sehen
-
-* Als Spieler möchte ich Leben verlieren können
- * Indem ich von einem Gegner getroffen werden
- * Dargestellt durch eingefärbten Bildschirm
-
-***
-
 
 * Als Spieler möchte ich Gegnern begegnen
  * Wachen
@@ -67,5 +55,23 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
 * Als Spieler möchte ich die Steuerung ändern können
  * Durch Definierung im Optionsmenü
 
+***
+Hier befinden sich bereits fertig implementierte Features aus dem Product Backlog
 
+###  Hauptfeatures
+* Als Spieler möchte ich mich bewegen können
+ * Vorwärts (W-Taste / Pfeil-Vorne-Taste)
+ * Rückwärts (S-Taste / Pfeil-Hinten-Taste)
+ * Seitwärts (A-&D-Taste / Pfeil-Links & Pfeil-Rechts-Taste)
+ * Lehnen (Q- / E - Taste)
+ * Springen (Leertaste)
+ * Ducken (STRG links)
+ * Laufen (SHIFT links)
 
+* Als Spieler möchte ich mein Leben nicht sehen
+
+* Als Spieler möchte ich verfolgt werden können
+
+* Als Spieler möchte ich Leben verlieren können
+ * Indem ich von einem Gegner getroffen werden
+ * Dargestellt durch eingefärbten Bildschirm
