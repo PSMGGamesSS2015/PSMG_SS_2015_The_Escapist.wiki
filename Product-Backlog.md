@@ -43,6 +43,8 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
 * Als Spieler möchte ich das aktuelle Spiel abbrechen und ein neues starten können
  * Indem ich im Menü auf "Neues Spiel" klicke
 
+* Als Spieler möchte ich ein aufregendes Spiel erleben
+
 ### Extra Features
 * Als Spieler möchte ich die Spieleinstellungen ändern können
  * Lautstärke
