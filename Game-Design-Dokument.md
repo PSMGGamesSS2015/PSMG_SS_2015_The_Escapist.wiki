@@ -82,7 +82,7 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 [Level 1 - Gefängniszelle - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.jpg)
 
-[Level 1 - Gefängniflur](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_2.jpg)
+[Level 1 - Gefängnisflur](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_2.jpg)
 
 [Level 1 - Wäscheschacht](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Laundry_tunnel.jpg)
 
@@ -113,9 +113,20 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 ### Level 2
 ##### Vorlagen
-[Catacombs_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_1.jpg)
+[Level 2 - Waschküche](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Washhouse.jpg)
 
-[Catacombs_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_2.jpg)
+[Level 2 - Kanalisation - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Canalisation_1.jpg)
+
+[Level 2 - Kanalisation - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Canalisation_2.jpg)
+
+[Level 2 - Kanalisation - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Canalisation_3.jpg)
+
+[Level 2 - Katakomben - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Catacombs_1.jpg)
+
+[Level 2 - Katakomben - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Catacombs_2.jpg)
+
+[Level 2 - Maschinenraum](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Machine_room.jpg)
+
 
 #### Objekte
 |Objekt   |Bereits implementiert?|
