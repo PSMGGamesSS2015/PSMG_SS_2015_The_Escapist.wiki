@@ -172,11 +172,11 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 ##### Vorlagen
 [Level 3 - Burginnenhof](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/Inner_ward.jpg)
 
-[Level 3 - Kathedrale - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/cathedral_1.jpg)
+[Level 3 - Kathedrale - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Cathedral_1.jpg)
 
-[Level 3 - Kathedrale - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/cathedral_2.jpg)
+[Level 3 - Kathedrale - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Cathedral_2.jpg)
 
-[Level 3 - Kathedrale - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/cathedral_3.jpg)
+[Level 3 - Kathedrale - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Cathedral_3.jpg)
 
 #### Objekte
 |Objekt   |Bereits implementiert?|
@@ -289,26 +289,32 @@ Im dritten Level angekommen gelangt die Protagonistin durch den Aufzug des Masch
 ### Spieler
 Gerlin findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr. Sie kennt nur ihren Namen und weiß, dass sie nicht die Person ist, für die sie gehalten wird. Ihr wurden alle Gegenstände abgenommen, die sie einst mit sich führte, bis auf eines – ihre Haarnadel. Dadurch, dass sie in einer Diebesgilde aufgewachsen ist, beherrscht sie das Handwerk der leisen Fortbewegung und des Öffnen von Schlössern mittels Haarnadeln.
 Nichtsdestoweniger riecht das Ganze nach einer üblen Verschwörung, der es jetzt zu ent-kommen gilt.
+
 [Spielcharakter - Gerlin](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Player_gerlin.jpg)
 
 ### Wache
 Sie sind gewöhnliche Wachen, welche von früh bis spät nichts zu tun haben. Dies veranlasst sie zu regem Alkoholkonsum, weshalb diese ihre Umgebung nicht immer gänzlich im Blick haben.
+
 [Spielcharakter - Wache](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_guard.jpg)
 
 ### Kanalisationstroll
 Ein alter Troll, der einst dem Gefängnis entkommen ist und Okkultisten in die Hände kam, welche furchtbare Experimente an ihm durchführten.
+
 [Spielcharakter - Kanalisationstroll](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_troll.jpg)
 
 ### Ratte
 Nebst dem Kanalisationstroll bewachen auch Ratten die Abwässer. An ihnen wurden ebenfalls Experimente durchgeführt, weswegen sie besonders aggressiv sind.
+
 [Spielcharakter - Ratte](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_rat.jpg)
 
 ### Okkultisten
 Okkultisten gehören einer mystischen Sekte an, über die nicht viel bekannt ist. Über sie weiß man nur, dass sie ominöse Experimente durchführen und einem Anführer Untertan sind.
+
 [Spielcharakter - Okkultist](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_occultist.jpg)
 
 ### Roboter
 Roboter stellen die Krönung der durchgeführten Experimente dar. Sie werden von Okkultisten eingesetzt um ihre Ritualstätten abzusichern.
+
 [Spielcharakter - Roboter](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_robot.jpg)
 
 ## Handlungsverlauf
@@ -323,6 +329,8 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 ## Aufgabenverteilung
 |Bereich   |Aufgabe   |Verantwortlicher   |
 |---|---|---|
+|2D   |Decalerstellung   | Oliver Pöppel (qliffp) |
+|2D   |Texturierung   | Oliver Pöppel (qliffp), Benedikt Hierl (C0rvus) |   
 |3D   |Animation   | Daniel Hecht (Daniel192)   |
 |3D   |Objekterstellung   |Daniel Hecht (Daniel192) / Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)    |
 |3D   |Erstellung v. Levelsets   |Benedikt Hierl (C0rvus)   |
@@ -331,8 +339,9 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |Coding   |Künstliche Intelligenz   |Tobias Zirngibl (Toby3011)   |
 |GameDesign   |"Story telling"   |Chirstoph Herbert (Chris-shari)   |
 |GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur)   |
-|Verschiedenes|Usability / Testing  |Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)   |
+|Verschiedenes|Usability / Play-Testing  |Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)   |
+|Verschiedenes   |Soundsets   |Julien Wachter (Julien-ur), Daniel Hecht (Daniel192)   |
 |Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
 
 ## Projektplan
-Der Projektplan ist dem Product Backlog und den entsprechend gesetzten Milestones zu entnehmen. Eine extra Einpflegung dieses hier ist zu zeitaufwändig und bringt keinen effektiven Mehrwert gegenüber der manuellen Sichtung an den entsprechenden Stellen. Hierum wird um Verständnis gebeten.
+Der Projektplan ist den Milestones, dem Product Backlog den und dem GameDesignDokument zu entnehmen, da der Projektplan dynamisch gestaltet ist und wöchentlich angepasst wird. Zusätzliche Informationen lassen sich den wöchentlichen Jour Fixe-Protokollen der Projektgruppe auf der Dropbox entnehmen.
