@@ -170,13 +170,13 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 ### Level 3
 ##### Vorlagen
-[Level 3 - Burginnenhof](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/Inner_ward.jpg)
+[Level 3 - Burginnenhof](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Inner_ward.jpg)
 
-[Level 3 - Kathedrale - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Cathedral_1.jpg)
+[Level 3 - Kathedrale - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Cathedral_1.jpg)
 
-[Level 3 - Kathedrale - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Cathedral_2.jpg)
+[Level 3 - Kathedrale - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Cathedral_2.jpg)
 
-[Level 3 - Kathedrale - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Cathedral_3.jpg)
+[Level 3 - Kathedrale - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Cathedral_3.jpg)
 
 #### Objekte
 |Objekt   |Bereits implementiert?|
