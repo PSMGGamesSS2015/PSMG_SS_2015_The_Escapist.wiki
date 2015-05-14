@@ -6,7 +6,7 @@
 |0.2   |Gänzliche Ausschmückung aller Bereiche |Benedikt Hierl   |
 |0.3   |Review und Korrektur   |Christoph Herbert   |
 |0.4   |Überarbeitung der Objekte (Tabellenansicht)  |Benedikt Hierl   |
-|   |   |   |
+|0.5   |Aktualisierung von Bildmaterial   |Benedikt Hierl   |
 |   |   |   |
 |   |   |   |
 
@@ -76,19 +76,17 @@ Kernmechanik
 Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigkeitsgrades)
 ### Level 1
 ##### Vorlagen
-[Canalisation_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_1.JPG)
+[Level 1 - Gefängniszelle - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_1.jpg)
 
-[Canalisation_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_2.jpg)
+[Level 1 - Gefängniszelle - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_3.jpg)
 
-[Canalisation_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Canalisation_3.jpg)
+[Level 1 - Gefängniszelle - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.jpg)
 
-[Prison_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_1.jpg)
+[Level 1 - Gefängniflur](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_2.jpg)
 
-[Prison_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_2.jpg)
+[Level 1 - Wäscheschacht](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Laundry_tunnel.jpg)
 
-[Prison_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_3.jpg)
-
-[Prison_4](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.jpg)
+[Level 1 - Sketch](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Level_1_Sketch.jpg)
 
 #### Objekte
 |Objekt   |Bereits implementiert?|
