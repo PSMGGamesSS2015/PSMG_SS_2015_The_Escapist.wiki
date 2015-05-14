@@ -121,11 +121,11 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 [Level 2 - Kanalisation - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Canalisation_3.jpg)
 
-[Level 2 - Katakomben - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Catacombs_1.jpg)
+[Level 2 - Katakomben - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_1.jpg)
 
-[Level 2 - Katakomben - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Catacombs_2.jpg)
+[Level 2 - Katakomben - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_2.jpg)
 
-[Level 2 - Maschinenraum](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Machine_room.jpg)
+[Level 2 - Maschinenraum](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Machine_room.png)
 
 
 #### Objekte
@@ -170,11 +170,13 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 ### Level 3
 ##### Vorlagen
-[Cathedral_1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_1.jpg)
+[Level 3 - Burginnenhof](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/Inner_ward.jpg)
 
-[Cathedral_2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_2.jpg)
+[Level 3 - Kathedrale - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/cathedral_1.jpg)
 
-[Cathedral_3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_4/cathedral_3.jpg)
+[Level 3 - Kathedrale - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/cathedral_2.jpg)
+
+[Level 3 - Kathedrale - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/cathedral_3.jpg)
 
 #### Objekte
 |Objekt   |Bereits implementiert?|
@@ -207,7 +209,7 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 ## Regelwerk
 ### Spielfigur
-Die Protagonistin kann sich in ihrer Umgebung bewegen. Hierbei kann sie folgende Aktio-nen ausführen:
+Die Protagonistin kann sich in ihrer Umgebung bewegen. Hierbei kann sie folgende Aktionen ausführen:
 * Vorwärts / rückwärts / seitwärts gehen
 * Nach links / rechts lehnen (um Ecken sehen)
 * Springen
@@ -259,16 +261,18 @@ Mit Erreichen des Endes eines Levels wird der nächste Level geladen. Wird der l
 * Verlustbedingungen:			Spieler stirbt, bedingt durch Mangel an Leben
 
 ## Controls
-Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WASD / Pfeiltastensteue-rung bewegt er sich durch das Spiel.
-Zudem kann mittels drücken der Taste Return mit Objekten interagiert werden.
-Mittels Drücken der Taste Q und E kann sich der Spieler seitlich lehnen, um seitlich zu spähen. Mit STRG kann der Spieler schleichen und sich geduckt fortbewegen, LEFT STRG lässt den Spieler laufen.
+Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WASD / Pfeiltastensteuerung bewegt er sich durch das Spiel.
+Zudem kann mittels drücken der linken Maustaste mit Objekten interagiert werden. Ein Betätigen der LEERTASTE veranlasst den Spieler zu springen.
+Mittels Drücken der Taste Q und E kann sich der Spieler seitlich lehnen, um seitlich zu spähen, was ihn kurzfristig bewegungsunfähig macht. 
+Mit STRG kann der Spieler schleichen und sich geduckt fortbewegen, LEFT SHIFT lässt den Spieler laufen.
+
 
 ## Spielmodi
 Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
 * Leicht:	Kurzes Regenationsintervall
 * Normal:	Normales Regenerationsintervall
 * Schwer:	Stark verlangsamtes Regenerationsintervall
-
+Das Regenerationsintervall beschreibt das zeitliche Intervall innerhalb dessen die Lebensenergie des Hauptcharakters regeneriert wird.
 
 ## Levels
 ### Level 1
@@ -285,15 +289,27 @@ Im dritten Level angekommen gelangt die Protagonistin durch den Aufzug des Masch
 ### Spieler
 Gerlin findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr. Sie kennt nur ihren Namen und weiß, dass sie nicht die Person ist, für die sie gehalten wird. Ihr wurden alle Gegenstände abgenommen, die sie einst mit sich führte, bis auf eines – ihre Haarnadel. Dadurch, dass sie in einer Diebesgilde aufgewachsen ist, beherrscht sie das Handwerk der leisen Fortbewegung und des Öffnen von Schlössern mittels Haarnadeln.
 Nichtsdestoweniger riecht das Ganze nach einer üblen Verschwörung, der es jetzt zu ent-kommen gilt.
+[Spielcharakter - Gerlin](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Player_gerlin.jpg)
 
-### Wachen
+### Wache
 Sie sind gewöhnliche Wachen, welche von früh bis spät nichts zu tun haben. Dies veranlasst sie zu regem Alkoholkonsum, weshalb diese ihre Umgebung nicht immer gänzlich im Blick haben.
+[Spielcharakter - Wache](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_guard.jpg)
 
 ### Kanalisationstroll
 Ein alter Troll, der einst dem Gefängnis entkommen ist und Okkultisten in die Hände kam, welche furchtbare Experimente an ihm durchführten.
+[Spielcharakter - Kanalisationstroll](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_troll.jpg)
+
+### Ratte
+Nebst dem Kanalisationstroll bewachen auch Ratten die Abwässer. An ihnen wurden ebenfalls Experimente durchgeführt, weswegen sie besonders aggressiv sind.
+[Spielcharakter - Ratte](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_rat.jpg)
 
 ### Okkultisten
 Okkultisten gehören einer mystischen Sekte an, über die nicht viel bekannt ist. Über sie weiß man nur, dass sie ominöse Experimente durchführen und einem Anführer Untertan sind.
+[Spielcharakter - Okkultist](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_occultist.jpg)
+
+### Roboter
+Roboter stellen die Krönung der durchgeführten Experimente dar. Sie werden von Okkultisten eingesetzt um ihre Ritualstätten abzusichern.
+[Spielcharakter - Roboter](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_robot.jpg)
 
 ## Handlungsverlauf
 Gerlin wurde unberechtigterweise inhaftiert. Während ihrer Gefangennahme wurde sie ihrer Gegenstände beraubt und sie hat nur noch ihre Kleidung und eine Haarspange, die ihr nicht abgeknöpft wurde. Da sie in einer Diebesgilde aufgewachsen ist, beherrscht sie leise Bewegungsmuster und kann Schlösser knacken.
