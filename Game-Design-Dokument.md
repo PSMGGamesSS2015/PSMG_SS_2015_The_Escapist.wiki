@@ -344,4 +344,43 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
 
 ## Projektplan
-Der Projektplan ist den Milestones, dem Product Backlog den und dem GameDesignDokument zu entnehmen, da der Projektplan dynamisch gestaltet ist und wöchentlich angepasst wird. Zusätzliche Informationen lassen sich den wöchentlichen Jour Fixe-Protokollen der Projektgruppe auf der Dropbox entnehmen.
+**Sprint Review #01 @ 24.04.2015**
+* Implementierung von einfachen Bewegungsmustern
+ * Gehen / Laufen / Ducken
+* Implementierung der Interaktion mit Objekten
+ * Aufheben / Werfen von Objekten
+ * Auslösen von Schaltern
+ * Öffnen von Türen
+* Implementierung von grober Gegner K.I.
+* Implementierung von grober Kernmechanik
+ * Verstecken in Schatten
+* Erschaffung von simplen Testlevel zur Veranschaulichung der Implementierung
+
+**Sprint Review #02 @ 22.05.2015**
+* Verfeinerung der Bewegungsmuster
+ * Anpassen der horizontalen / vertikalen Mausgeschwindigkeit
+* Implementierung von Sichtlock (-> verhindert Purzelbaum 360°-Vertikalsicht)
+ * Einfügen der Möglichkeit des „Um-die-Ecke-Spähens“
+* Verfeinerung des Codes
+ * Saubere Kommentierung (Summaries und extra Kommentare)
+ * Einführung von zentralem Gamecontroller
+* Verfeinerung der Kernmechanik durch Einsatz verschiedener Messtechniken
+ * Kombination der Methodik der Lichtintensität an beliebigen Punkten des Characters mit dem Auslesen von Farb/- Helligkeitswerten des Bodens
+* Fertigstellung und Verwendung erster Levelsets
+* Fertigstellung von Protagonistin (handcrafted!)
+* Versehen von Protagonistin mit ersten Animationen
+* Fixen grober Bugs (z.B. Superjump bei Kollision mit Objekten)
+
+**Sprint Review #03 @ xx.06.2015**
+* Implementierung der Mechanik des Schlösserknackens (âlâ Gothic)
+* Gewährleistung der „Verstecken“-Funktionalität
+ * Sowohl am Boden
+ * Als auch im Sprung
+* Fertigstellung des ersten Levels
+ * Inklusive Assets, Decals und Soundeffekten
+* Animationsverhalten von Protagonistin komplettiert
+* Animationsverhalten von Gegner (Wache) komplettiert
+* Implementierung intelligenter K.I. (Gegner verfolgen Spieler, wenn dieser sich hinter einer Wand befindet und laut ist)
+* Erste durchgeführte Usability-Tests
+
+Der hier dargestellte Projektplan gibt die grobe Richtung des Projekts vor. Hierbei ist zu berücksichtigen, dass selbiger natürlich dynamisch den personellen Ressourcen und, im Projekt zu begegnenden Herausforderungen, entsprechend angepasst wird. Für eine genauere Verfolgung wird auf die Milestones, den Product Backlog und das GameDesignDocument verwiesen. Zusätzliche Informationen lassen sich zudem den wöchentlichen Jour Fixe-Protokollen der Projektgruppe auf der Dropbox entnehmen.
