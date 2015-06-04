@@ -97,10 +97,10 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |Tisch   |ja |
 |Schemel   |ja |
 |Strohballen   |nein |
-|Haarnadel  |nein |
+|Haarnadel  |ja |
 |Folterwerkzeug   |nein |
 |Lebensmittel   |nein |
-|Besteck   |nein |
+|Besteck   |ja |
 |Kerzen   |ja |
 |Holztüre |ja |
 |Sicherungskasten   |ja |
