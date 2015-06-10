@@ -333,7 +333,7 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |2D   |Decalerstellung   | Oliver Pöppel (qliffp) |
 |2D   |Texturierung   | Oliver Pöppel (qliffp), Benedikt Hierl (C0rvus) |   
 |3D   |Animation   | Daniel Hecht (Daniel192)   |
-|3D   |Objekterstellung   |Daniel Hecht (Daniel192) / Oliver Pöppel (qliffp) / Benedikt Hierl (C0rvus)    |
+|3D   |Objekterstellung   |Oliver Pöppel (qliffp)|
 |3D   |Erstellung v. Levelsets   |Benedikt Hierl (C0rvus)   |
 |Coding   |Spielerbewegung   |Christoph Herbert (Chris-shari)   |
 |Coding   |Umgebungsinteraktion   |Julien Wachter (Julien-ur)   |
