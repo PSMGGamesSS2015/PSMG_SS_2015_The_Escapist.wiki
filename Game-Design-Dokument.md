@@ -211,9 +211,10 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 ### Spielfigur
 Die Protagonistin kann sich in ihrer Umgebung bewegen. Hierbei kann sie folgende Aktionen ausführen:
 * Vorwärts / rückwärts / seitwärts gehen
+* Vowräts / rückwärts laufen
 * Nach links / rechts lehnen (um Ecken sehen)
 * Springen
-* Schleichen
+* Ducken / Schleichen
 * Verstecken (in Schatten)
 * Objekte benützen
 
@@ -238,7 +239,7 @@ Gegnerische Figuren können sich ebenfalls in ihrer Umgebung bewegen und folgend
 * Angreifen
 
 Gegnerische Figuren können nicht sterben.
-Eine Ausnahme stellt der Endboss im letzten Level dar, welcher mittels Interaktion mit der Umgebung indirekt getötet werden kann.
+Eine Ausnahme stellt der Endgegner im letzten Level dar, welcher mittels Interaktion mit der Umgebung indirekt getötet werden kann.
 
 ### Objekte
 Objekte unterliegen folgenden Interaktionen:
