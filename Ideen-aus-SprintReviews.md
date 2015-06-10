@@ -24,6 +24,7 @@ Diese Seite ist als Art Notizzettel anzusehen und kein Bestandteil des Product B
 Features:
 * Mehr Mechanismen für das Schlösserknacken (Nicht nur Links-Rechts-Klick, sondern Bewegung der Maus, Tasten, sonstiges)
 * Möglichkeit Wachen zu verletzen/töten (Fallen, Waffen)
+
 ###KI:
 * Bessere Wegfindung
 * Gefährlicher (Kann man leicht umgehen, auch ohne sich verstecken zu müssen)
