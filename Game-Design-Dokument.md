@@ -333,7 +333,7 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |2D   |Decalerstellung   | Oliver Pöppel (qliffp) |
 |2D   |Texturierung   | Oliver Pöppel (qliffp), Benedikt Hierl (C0rvus) |   
 |3D   |Animation   | Daniel Hecht (Daniel192)   |
-|3D   |Objekterstellung   |Daniel Hecht (Daniel192) / Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)    |
+|3D   |Objekterstellung   |Daniel Hecht (Daniel192) / Oliver Pöppel (qliffp) / Benedikt Hierl (C0rvus)    |
 |3D   |Erstellung v. Levelsets   |Benedikt Hierl (C0rvus)   |
 |Coding   |Spielerbewegung   |Christoph Herbert (Chris-shari)   |
 |Coding   |Umgebungsinteraktion   |Julien Wachter (Julien-ur)   |
@@ -341,7 +341,7 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |GameDesign   |"Story telling"   |Chirstoph Herbert (Chris-shari)   |
 |GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur)   |
 |Verschiedenes|Usability / Play-Testing  |Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)   |
-|Verschiedenes   |Soundsets   |Julien Wachter (Julien-ur), Daniel Hecht (Daniel192)   |
+|Verschiedenes   |Soundsets   |Chirstoph Herbert (Chris-shari) / Julien Wachter (Julien-ur) / Daniel Hecht (Daniel192)   |
 |Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
 
 ## Projektplan
