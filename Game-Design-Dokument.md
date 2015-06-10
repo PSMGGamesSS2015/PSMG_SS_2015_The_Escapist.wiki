@@ -266,7 +266,7 @@ Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombinatio
 Zudem kann mittels drücken der linken Maustaste mit Objekten interagiert werden. Ein Betätigen der LEERTASTE veranlasst den Spieler zu springen.
 Mittels Drücken der Taste Q und E kann sich der Spieler seitlich lehnen, um seitlich zu spähen, was ihn kurzfristig bewegungsunfähig macht. 
 Mit STRG kann der Spieler schleichen und sich geduckt fortbewegen, LEFT SHIFT lässt den Spieler laufen.
-
+Mittels Betätigen der F-Taste und dem Anschließenden Betätigen der linken bzw. rechten Maustaste lassen sich Schlösser knacken im gewohnten Stile des Spiels „Gothic“.
 
 ## Spielmodi
 Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
@@ -372,16 +372,28 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 * Versehen von Protagonistin mit ersten Animationen
 * Fixen grober Bugs (z.B. Superjump bei Kollision mit Objekten)
 
-**Sprint Review #03 @ xx.06.2015**
+**Sprint Review #03 @ 12.06.2015**
 * Implementierung der Mechanik des Schlösserknackens (âlâ Gothic)
+* Implementierung von Statemachine (Gegner)
+* Erstellung eines Kompendiums an geeigneten Soundfiles
 * Gewährleistung der „Verstecken“-Funktionalität
  * Sowohl am Boden
  * Als auch im Sprung
-* Fertigstellung des ersten Levels
- * Inklusive Assets, Decals und Soundeffekten
-* Animationsverhalten von Protagonistin komplettiert
+* Grobe Fertigstellung des ersten Levels
 * Animationsverhalten von Gegner (Wache) komplettiert
-* Implementierung intelligenter K.I. (Gegner verfolgen Spieler, wenn dieser sich hinter einer Wand befindet und laut ist)
-* Erste durchgeführte Usability-Tests
+* Implementierung intelligenter K.I. (Spielerverfolgung im Dunkeln für gewisses Zeitintervall)
+* Erste durchgeführte Play-Tests [GamesBavaria]
+
+**Sprint Review #04 @ xx.07.2015**
+* Fertigstellung des ersten Levels, unter Verwendung von
+ * Terrain als Boden
+ * Soundeffekten
+ * Neaurtigen Levelsets (Rundungen, weg vom "Klötzchen"-Stil)
+ * Assets und Decals
+* Implementierung von Soundeffekten
+* Implementierung intelligenterer K.I. (Spielerverfolgung, wenn hinter Wand)
+* Verzahnung der Kernmechanik in Hinsicht auf Umgebungsgeräusche
+* Komplettierung des Animationsverhaltens des Gegners
+* Komplettierung des Animationsverhaltens der Protagonistin
 
 Der hier dargestellte Projektplan gibt die grobe Richtung des Projekts vor. Hierbei ist zu berücksichtigen, dass selbiger natürlich dynamisch den personellen Ressourcen und, im Projekt zu begegnenden Herausforderungen, entsprechend angepasst wird. Für eine genauere Verfolgung wird auf die Milestones, den Product Backlog und das GameDesignDocument verwiesen. Zusätzliche Informationen lassen sich zudem den wöchentlichen Jour Fixe-Protokollen der Projektgruppe auf der Dropbox entnehmen.
