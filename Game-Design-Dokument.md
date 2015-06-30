@@ -93,7 +93,7 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |---|---|
 |Gitter m. Schloss   |ja |
 |Fässer    |ja |
-|Geröll   |nein |
+|Geröll   |ja|
 |Tisch   |ja |
 |Schemel   |ja |
 |Strohballen   |ja |
