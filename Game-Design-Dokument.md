@@ -324,18 +324,21 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |Bereich   |Aufgabe   |Verantwortlicher   |
 |---|---|---|
 |2D   |Decalerstellung   | Oliver Pöppel (qliffp) |
-|2D   |Texturierung   | Oliver Pöppel (qliffp), Benedikt Hierl (C0rvus) |   
-|3D   |Animation   | Daniel Hecht (Daniel192)   |
-|3D   |Objekterstellung   |Oliver Pöppel (qliffp)|
+|2D   |Texturierung   | Oliver Pöppel (qliffp) / Benedikt Hierl (C0rvus) |   
+|3D   |Objekterstellung   |Daniel Hecht (Daniel192) / Benedikt Hierl (C0rvus) / Oliver Pöppel (qliffp)|
 |3D   |Erstellung v. Levelsets   |Benedikt Hierl (C0rvus)   |
 |Coding   |Spielerbewegung   |Christoph Herbert (Chris-shari)   |
 |Coding   |Umgebungsinteraktion   |Julien Wachter (Julien-ur)   |
 |Coding   |Künstliche Intelligenz   |Tobias Zirngibl (Toby3011)   |
-|GameDesign   |"Story telling"   |Chirstoph Herbert (Chris-shari)   |
-|GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur)   |
+|Coding   |Schleichen-Funktionalität   |Tobias Zirngibl (Toby3011)   |
+|GameDesign   |Storytelling   |Christoph Herbert (Chris-shari)   |
+|GameDesign   |Menüerzeugung   |Tobias Zirngibl (Toby3011)   |
+|GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) / Oliver Pöppel (qliffp) / Christoph Herbert (Chris-shari)  |
+|GameDesign   |Animation   |Christoph Herbert (Chris-shari)   |
 |Verschiedenes|Usability / Play-Testing  |Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)   |
-|Verschiedenes   |Soundsets   |Chirstoph Herbert (Chris-shari) / Julien Wachter (Julien-ur) / Daniel Hecht (Daniel192)   |
+|Verschiedenes|Soundsets|   |Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) /  Soundsets   Christoph Herbert (Chris-shari)|
 |Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
+|Verschiedenes   |Arbeitsvorbereitung   |Benedikt Hierl (C0rvus)   |
 
 ## Projektplan
 **Sprint Review #01 @ 24.04.2015**
