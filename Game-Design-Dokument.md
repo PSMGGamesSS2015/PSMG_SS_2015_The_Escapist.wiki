@@ -380,12 +380,12 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 * Implementierung intelligenter K.I. (Spielerverfolgung im Dunkeln für gewisses Zeitintervall)
 * Erste durchgeführte Play-Tests [GamesBavaria]
 
-**Sprint Review #04 @ xx.07.2015**
+**Sprint Review #04 @ 03.07.2015**
 * Fertigstellung des ersten Levels, unter Verwendung von
- * Terrain als Boden
+ * "Terrain" als Alternative für Boden
  * Soundeffekten
  * Neaurtigen Levelsets (Rundungen, weg vom "Klötzchen"-Stil)
- * Assets und Decals
+ * Vorgefertigten Assets und Decals
 * Implementierung von Soundeffekten
 * Implementierung intelligenterer K.I. (Spielerverfolgung, wenn hinter Wand)
 * Verzahnung der Kernmechanik in Hinsicht auf Umgebungsgeräusche
