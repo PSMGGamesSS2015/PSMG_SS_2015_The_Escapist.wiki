@@ -96,10 +96,9 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |Geröll   |nein |
 |Tisch   |ja |
 |Schemel   |ja |
-|Strohballen   |nein |
+|Strohballen   |ja |
 |Haarnadel  |ja |
-|Folterwerkzeug   |nein |
-|Lebensmittel   |nein |
+|Lebensmittel   |ja |
 |Besteck   |ja |
 |Kerzen   |ja |
 |Holztüre |ja |
@@ -109,7 +108,7 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |Figur  |Bereits implementiert?|
 |---|---|
 |Wache (betrunken)|nein |
-|Superwache (nicht betrunken)  |nein |
+|Superwache (nicht betrunken)  |ja |
 
 ### Level 2
 ##### Vorlagen
@@ -137,34 +136,34 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |Wäschehaufen   |nein |
 |Wäscheleine   |nein |
 |Waschbecken   |nein |
-|Rohre   |nein |
+|Rohre   |ja |
 |Seifenstück   |nein |
-|Abflussgitter   |nein |
+|Abflussgitter   |ja |
 |----|----|
 |Kanalisation|----|
-|Rundgitter|nein |
-|Schotter   |nein |
+|Rundgitter|ja |
+|Schotter   |ja |
 |----|----|
 |Katakomben|----|
 |Särge (geschlossen / offen)|nein |
-|Knochen / Gebeine |nein |
-|Opferbeigaben|nein |
-|Alchemie-Utensilien |nein |
-|Alchemie-Tisch |nein |
-|Stromgeneratoren |nein |
+|Knochen / Gebeine |ja |
+|Opferbeigaben|ja |
+|Alchemie-Utensilien |ja |
+|Alchemie-Tisch |ja |
+|Stromgeneratoren |ja |
 |----|----|
 |Maschinenraum|----|
-|Maschinen|nein |
-|Generatoren |nein |
+|Maschinen|ja |
+|Generatoren |ja |
 |Zahnräder |nein |
 |Überwachungskameras |nein |
 
 #### Figuren
 |Figur  |Bereits implementiert?|
 |---|---|
-|Kanalisationstroll|nein |
-|Ratten|nein |
-|Okkultisten|nein |
+|Kanalisationstroll|ja |
+|Ratten|ja |
+|Okkultisten|ja |
 |Roboter|nein |
 
 
@@ -189,23 +188,17 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |Straßenlaternen   |nein |
 |---|---|
 |Kathedrahle|----|
-|Altar|nein |
-|Kerzenständer|nein |
-|Gebetsbänke|nein |
-|Religiöse Symbole|nein |
-|Bücher|nein |
-|Buchschränke|nein |
-|----|----|
-|Maschinenraum|----|
-|Maschinen|nein |
-|Generatoren |nein |
-|Zahnräder |nein |
-|Überwachungskameras |nein |
+|Altar|ja |
+|Kerzenständer|ja |
+|Gebetsbänke|ja |
+|Religiöse Symbole|ja |
+|Bücher|ja |
+|Buchschränke|ja |
 
 #### Figuren:
 |Figur  |Bereits implementiert?|
 |---|---|
-|Okkultist|nein |
+|Okkultist|ja |
 
 ## Regelwerk
 ### Spielfigur
