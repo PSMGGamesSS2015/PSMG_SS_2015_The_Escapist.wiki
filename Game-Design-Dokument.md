@@ -7,7 +7,7 @@
 |0.3   |Review und Korrektur   |Christoph Herbert   |
 |0.4   |Überarbeitung der Objekte (Tabellenansicht)  |Benedikt Hierl   |
 |0.5   |Aktualisierung von Bildmaterial   |Benedikt Hierl   |
-|   |   |   |
+|0.6   |Neuausrichtung der Arbeitsteilung   |Benedikt Hierl   |
 |   |   |   |
 
 
@@ -336,7 +336,7 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 |GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) / Oliver Pöppel (qliffp) / Christoph Herbert (Chris-shari)  |
 |GameDesign   |Animation   |Christoph Herbert (Chris-shari)   |
 |Verschiedenes|Usability / Play-Testing  |Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)   |
-|Verschiedenes|Soundsets|  Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) /  Soundsets   Christoph Herbert (Chris-shari)|
+|Verschiedenes|Soundsets|  Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) /  Christoph Herbert (Chris-shari)|
 |Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
 |Verschiedenes   |Arbeitsvorbereitung   |Benedikt Hierl (C0rvus)   |
 
