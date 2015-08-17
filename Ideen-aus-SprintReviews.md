@@ -4,8 +4,11 @@ Diese Seite ist als Art Notizzettel anzusehen und kein Bestandteil des Product B
 
 * 3rd-Person Ansicht als Zwischenelement (für Rätsel?)
 * 3rd-Person Ansicht als "MAP"-Ersatz
-
 * Implementierung von Seefahrer-Algorithmus [immer am Rand entlang] für Gegner (wenn Spieler hinter Wand ist und Lärm macht, wie gelangt Gegner zu Spieler..)
+* Implementierung von Ingame-Menü, welches bei Pausierung erscheint
+* Implementierung von Übersichtskarte zur Unterstützung der Orientierung
+* Unterschiedliche Musikeinspielung je nach Spielgeschehen (z.B. Chasing, Sneaking,.. )
+
 
 ***
 
