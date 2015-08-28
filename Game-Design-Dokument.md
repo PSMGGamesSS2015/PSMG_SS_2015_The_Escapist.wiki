@@ -264,22 +264,38 @@ Die Spielwelt ist geprägt von dunklen und nur spärlich beleuchteten Abschnitte
 ## Aufgabenverteilung
 |Bereich   |Aufgabe   |Verantwortlicher   |
 |---|---|---|
-|2D   |Decalerstellung   | Oliver Pöppel (qliffp) |
-|2D   |Texturierung   | Oliver Pöppel (qliffp) / Benedikt Hierl (C0rvus) |   
-|3D   |Objekterstellung   |Daniel Hecht (Daniel192) / Benedikt Hierl (C0rvus) / Oliver Pöppel (qliffp)|
-|3D   |Erstellung v. Levelsets   |Benedikt Hierl (C0rvus)   |
-|Coding   |Spielerbewegung   |Christoph Herbert (Chris-shari)   |
-|Coding   |Umgebungsinteraktion   |Julien Wachter (Julien-ur)   |
-|Coding   |Künstliche Intelligenz   |Tobias Zirngibl (Toby3011)   |
-|Coding   |Schleichen-Funktionalität   |Tobias Zirngibl (Toby3011)   |
-|GameDesign   |Storytelling   |Christoph Herbert (Chris-shari)   |
-|GameDesign   |Menüerzeugung   |Tobias Zirngibl (Toby3011)   |
-|GameDesign   |Levelerzeugung   |Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) / Oliver Pöppel (qliffp) / Christoph Herbert (Chris-shari)  |
-|GameDesign   |Animation   |Christoph Herbert (Chris-shari)   |
-|Verschiedenes|Usability / Play-Testing  |Christoph Herbert (Chris-shari) / Benedikt Hierl (C0rvus)   |
-|Verschiedenes|Soundsets|  Julien Wachter (Julien-ur) / Benedikt Hierl (C0rvus) /  Christoph Herbert (Chris-shari)|
-|Verschiedenes   |Organisation   |Benedikt Hierl (C0rvus)   |
-|Verschiedenes   |Arbeitsvorbereitung   |Benedikt Hierl (C0rvus)   |
+
+|3D|	(Re)-Texturierung Assets|	Oliver Pöppel|
+|3D|	Texturierung Protagonistin|	Benedikt Hierl|
+|3D|	Objekterzeugung	Oliver Pöppel| | Daniel Hecht|
+|3D|	Erzeugung Avatar|	Daniel Hecht|
+|3D|	Erzeugung Alarmspinne|	Daniel Hecht|
+|3D|	Erzeugung Levelsets|	Benedikt Hierl|
+|3D|	Bereitstellung Assetpacks|	Benedikt Hierl|
+|Audio|	Bereitstellung Audiosets|	Julien Wachter , Tobias Zirngibl , Benedikt Hierl , Christoph Herbert|
+|Coding|	Bewegungsverhalten Figuren|	Christoph Herbert|
+|Coding|	Interaktion mit Umgebung|	Julien Wachter|
+|Coding|	Inventarsystem|	Julien Wachter|
+|Coding|	Kameraführung|	Christoph Herbert|
+|Coding|	Künstliche Intelligenz|	Tobias Zirngibl , Julien Wachter|
+|Coding|	Spiellogik|	Tobias Zirngibl , Julien Wachter|
+|Coding|	Schlösserknacken|	Julien Wachter|
+|Coding|	Verstecken-Funktionalität|	Tobias Zirngibl , Julien Wachter|
+|GameDesign|	Animationcontroller|	Christoph Herbert|
+|GameDesign|	Setzen von Audio in Level|	Christoph Herbert|
+|GameDesign|	Erstellung Level 1|	Julien Wachter|
+|GameDesign|	Erstellung Level 2|	Oliver Pöppel|
+|GameDesign|	Erstellung Outro|	Benedikt Hierl|
+|GameDesign|	Detaillierung Level 2|	Oliver Pöppel , Benedikt Hierl|
+|GameDesign|	Detaillierung Level 1|	Benedikt Hierl , Julien Wachter|
+|GameDesign|	Storytelling|	Julien Wachter , Christoph Herbert|
+|UI|	Erstellung Haupt- / Pausemenü|	Tobias Zirngibl|
+|UI|	Erstellung HUD|	Tobias Zirngibl|
+|UI|	Deathscreen|	Tobias Zirngibl|
+|Verschiedenes|	Leitung / Organisation / Planung|	Benedikt Hierl|
+|Verschiedenes|	Dokumentation + Pflege (Sitzungen / GitHub, GameDesignDokument, Präsentationen)|	Benedikt Hierl|
+|Verschiedenes|	Bugfixing Playermodel|	Daniel Hecht|
+|Verschiedenes|	Bugtesting generell|	Daniel Hecht|
 
 ## Projektplan
 **Sprint Review #01 @ 24.04.2015**
