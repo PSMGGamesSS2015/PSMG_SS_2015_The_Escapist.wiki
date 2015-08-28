@@ -120,24 +120,13 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 
 [Level 2 - Kanalisation - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Canalisation_3.jpg)
 
-[Level 2 - Katakomben - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_1.jpg)
-
-[Level 2 - Katakomben - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/catacombs_2.jpg)
-
 [Level 2 - Maschinenraum](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_2/Machine_room.png)
 
 
 #### Objekte
 |Objekt   |Bereits implementiert?|
 |---|---|
-|Wäscheraum  |----|
-|Waschbrett   |nein |
-|Waschzuber   |nein |
-|Wäschehaufen   |nein |
-|Wäscheleine   |nein |
-|Waschbecken   |nein |
 |Rohre   |ja |
-|Seifenstück   |nein |
 |Abflussgitter   |ja |
 |----|----|
 |Kanalisation|----|
@@ -155,57 +144,19 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 |Maschinenraum|----|
 |Maschinen|ja |
 |Generatoren |ja |
-|Zahnräder |nein |
-|Überwachungskameras |nein |
+
 
 #### Figuren
 |Figur  |Bereits implementiert?|
 |---|---|
 |Kanalisationstroll|ja |
 |Ratten|ja |
-|Okkultisten|ja |
-|Roboter|nein |
-
-
-### Level 3
-##### Vorlagen
-[Level 3 - Burginnenhof](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Inner_ward.jpg)
-
-[Level 3 - Kathedrale - Stil 1](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Cathedral_1.jpg)
-
-[Level 3 - Kathedrale - Stil 2](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Cathedral_2.jpg)
-
-[Level 3 - Kathedrale - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_3/Cathedral_3.jpg)
-
-#### Objekte
-|Objekt   |Bereits implementiert?|
-|---|---|
-|Innenhof  |----|
-|Brunnen|nein |
-|Baum   |nein |
-|Strauch   |nein |
-|Großes Tor   |nein |
-|Straßenlaternen   |nein |
-|---|---|
-|Kathedrahle|----|
-|Altar|ja |
-|Kerzenständer|ja |
-|Gebetsbänke|ja |
-|Religiöse Symbole|ja |
-|Bücher|ja |
-|Buchschränke|ja |
-
-#### Figuren:
-|Figur  |Bereits implementiert?|
-|---|---|
-|Okkultist|ja |
 
 ## Regelwerk
 ### Spielfigur
 Die Protagonistin kann sich in ihrer Umgebung bewegen. Hierbei kann sie folgende Aktionen ausführen:
 * Vorwärts / rückwärts / seitwärts gehen
 * Vowräts / rückwärts laufen
-* Nach links / rechts lehnen (um Ecken sehen)
 * Springen
 * Ducken / Schleichen
 * Verstecken (in Schatten)
@@ -219,16 +170,15 @@ Der Spieler kann keinerlei Waffen einsetzen. Auch kann das Benutzen von in der G
 ### Verstecken von Spielfigur
 Ein Verstecken im Schatten unterliegt folgenden Regeln:
 * Dunkelheitsgrad 70% - 100% : Spieler wird nicht erkannt
-* Dunkelheitsgrad 69% - 40% : Spieler wird eher erkannt
-* Dunkelheitsgrad 0 - 39% : Spieler wird immer erkannt
+* Dunkelheitsgrad 69% - 0% : Spieler wird eher erkannt
 Das Verstecken im Schatten unterliegt natürlich auch der Nähe zum jeweiligen Gegnertyp, seinem Wahrnehmungsvermögen und zuvor, durch den Spieler, abgegebenen Geräuschen.
 
 ### Gegner
 Gegnerische Figuren können sich ebenfalls in ihrer Umgebung bewegen und folgende Aktionen ausführen:
-* Gehen / Patroullieren
-* Rennen / Verfolgen
-* Geräuschen nachgehen
-* Spieler entdecken
+* Patroullieren
+* Warten
+* Suchen
+* Verfolgen
 * Angreifen
 
 Gegnerische Figuren können nicht sterben.
@@ -237,11 +187,11 @@ Eine Ausnahme stellt der Endgegner im letzten Level dar, welcher mittels Interak
 ### Objekte
 Objekte unterliegen folgenden Interaktionen:
 * Liegen
-* Einsammeln
 * Benutzen
 * Verwenden
 
 Objekte sind nicht zerstörbar.
+Einzusammelnde Objekte werden optisch entsprechend dargestellt um sie von Ihrer Umgebung unterscheiden zu können. Das Werfen ist nur bei vier Objekttypen erlaubt.
 
 ### Level
 Ein Level ist gilt als erfolgreich beendet, wenn
@@ -257,31 +207,31 @@ Mit Erreichen des Endes eines Levels wird der nächste Level geladen. Wird der l
 ## Controls
 Der Spieler interagiert mittels Eingabemöglichkeiten von Tastatur in Kombination mit Maus. Mittels Maussteuerung sieht sich der Spieler im Spiel um, mittels WASD / Pfeiltastensteuerung bewegt er sich durch das Spiel.
 Zudem kann mittels drücken der linken Maustaste mit Objekten interagiert werden. Ein Betätigen der LEERTASTE veranlasst den Spieler zu springen.
-Mittels Drücken der Taste Q und E kann sich der Spieler seitlich lehnen, um seitlich zu spähen, was ihn kurzfristig bewegungsunfähig macht. 
 Mit STRG kann der Spieler schleichen und sich geduckt fortbewegen, LEFT SHIFT lässt den Spieler laufen.
-Mittels Betätigen der F-Taste und dem Anschließenden Betätigen der linken bzw. rechten Maustaste lassen sich Schlösser knacken im gewohnten Stile des Spiels „Gothic“.
+Mittels Anvisieren von Türen und anschließendem Betätigen der linken bzw. rechten Maustaste lassen sich Schlösser knacken im gewohnten Stile des Spiels „Gothic“.
 
 ## Spielmodi
-Das Spiel wird aus drei Schwierigkeitsgraden bestehen.
-* Leicht:	Kurzes Regenationsintervall
+Das Spiel besteht aus einem Schwierigkeitsgrad:
+
 * Normal:	Normales Regenerationsintervall
-* Schwer:	Stark verlangsamtes Regenerationsintervall
+
 Das Regenerationsintervall beschreibt das zeitliche Intervall innerhalb dessen die Lebensenergie des Hauptcharakters regeneriert wird.
 
 ## Levels
 ### Level 1
-Protagonistin findet sich in Gefängniszelle wieder. Sie bricht mit Hilfe eines Dietrichs aus der Gefängniszelle aus und versucht den Gefängniswärtern zu entkommen. Diese sind allerdings - bedingt durch die Abendzeit - stark angetrunken und reaktionsträge. Ein wacher Wächter erwartet Sie am Levelende. Der Level wird beendet durch die Flucht in den Wäscheschacht.
+Protagonistin findet sich in Gefängniszelle wieder. Sie bricht mit Hilfe eines Dietrichs aus der Gefängniszelle aus und versucht den Gefängniswärtern zu entkommen. Durch das Lösen von Rätseln (z.B. Ergänzen von fehlenden Rohrteilen oder Aufsammeln anderer "Quest"Gegenstände) und der Interaktion mit Objekten gelangt der Spieler zu einem Aufzug, mit dem er in den zweiten Level gelangt.
 
 ### Level 2
-In der Waschküche angekommen entdeckt die Protagonistin einen Durchgang für das Ab-wasser, welchem sie folgt. Anschließend findet sie sich in der Kanalisation wieder. Die Kanalisation wird von einem Kanalisationstroll und Ratten bewacht. Um zum nächsten Level zu gelangen muss die Protagonistin einen mit Fäkalien versetzen Durchgang sauber fluten. Hinter dem Durchgang befinden sich Katakomben, in welchem Okkultisten ihre Rituale und Experimente durchführen. An diesen vorbeigeschlichen, gelangt die Heldin in einen Maschi-nenraum, in welchem es einen Aufzug zu betätigen gilt, der sie in das dritte Level befördert.
+Im zweiten Level angekommen findet sich die Protagonistin in der Kanalisation wieder, welche von einem Troll und Wachen bewacht wird. Die Kanalisation ist stark verworren und verschüttet. Die Kanalisation ist geprägt von vielen Abschnitten mit unterschiedlichen Hindernissen die es zu überwinden gibt. Hierbei gibt es für die Protagonistin viele Abschnitte zu entdecken. Am Ende des zweiten Levels gelangt die Protagonistin einen lichtdurchfluteten Raum, welche Sie zum Outro bringt.
 
-### Level 3
-Im dritten Level angekommen gelangt die Protagonistin durch den Aufzug des Maschinen-raums in einem Innenhof voller Okkultisten. Dieser Innenhof beinhaltet ein großes Tor, den es mittels Einsetzen eines Symbols zu öffnen gilt. Um dieses Symbol zu finden muss sich die Protagonistin Ihren Weg durch eine Kathedrale bahnen, in welcher sie an einer erhöhten Stelle selbiges Symbol aufsammelt und durch Einsatz dessen in das Tor in die Freiheit gelangt.
+### Outro
+Im Outro, welches in einer Kathedrale spielt, erfährt die Protagonistin die Hintergründe über Gefangenschaft. Diese Informationen treiben die Heldin dazu so schnell wie möglich zu entkommen und sie flüchtet durch eine aufgehende Flügeltür im Kathendraleneingang.
+
 
 # Spielwelt
 ## Spielcharaktere
 ### Spieler
-Gerlin findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr. Sie kennt nur ihren Namen und weiß, dass sie nicht die Person ist, für die sie gehalten wird. Ihr wurden alle Gegenstände abgenommen, die sie einst mit sich führte, bis auf eines – ihre Haarnadel. Dadurch, dass sie in einer Diebesgilde aufgewachsen ist, beherrscht sie das Handwerk der leisen Fortbewegung und des Öffnen von Schlössern mittels Haarnadeln.
+Gerlin findet sich in einem dunklen Verließ wieder und besitzt keinerlei Erinnerung mehr. Sie kennt nur ihren Namen und weiß, dass sie nicht die Person ist, für die sie wohl gehalten wird. Ihr wurden alle Gegenstände abgenommen, die sie einst mit sich führte, bis auf eines – ihre Haarnadel. Dadurch, dass sie in einer Diebesgilde aufgewachsen ist, beherrscht sie das Handwerk der leisen Fortbewegung und des Öffnen von Schlössern mittels Haarnadeln.
 Nichtsdestoweniger riecht das Ganze nach einer üblen Verschwörung, der es jetzt zu ent-kommen gilt.
 
 [Spielcharakter - Gerlin](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Player_gerlin.jpg)
@@ -301,15 +251,6 @@ Nebst dem Kanalisationstroll bewachen auch Ratten die Abwässer. An ihnen wurden
 
 [Spielcharakter - Ratte](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_rat.jpg)
 
-### Okkultisten
-Okkultisten gehören einer mystischen Sekte an, über die nicht viel bekannt ist. Über sie weiß man nur, dass sie ominöse Experimente durchführen und einem Anführer Untertan sind.
-
-[Spielcharakter - Okkultist](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_occultist.jpg)
-
-### Roboter
-Roboter stellen die Krönung der durchgeführten Experimente dar. Sie werden von Okkultisten eingesetzt um ihre Ritualstätten abzusichern.
-
-[Spielcharakter - Roboter](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/figures/Enemy_robot.jpg)
 
 ## Handlungsverlauf
 Gerlin wurde unberechtigterweise inhaftiert. Während ihrer Gefangennahme wurde sie ihrer Gegenstände beraubt und sie hat nur noch ihre Kleidung und eine Haarspange, die ihr nicht abgeknöpft wurde. Da sie in einer Diebesgilde aufgewachsen ist, beherrscht sie leise Bewegungsmuster und kann Schlösser knacken.
