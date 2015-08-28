@@ -8,7 +8,7 @@
 |0.4   |Überarbeitung der Objekte (Tabellenansicht)  |Benedikt Hierl   |
 |0.5   |Aktualisierung von Bildmaterial   |Benedikt Hierl   |
 |0.6   |Neuausrichtung der Arbeitsteilung   |Benedikt Hierl   |
-|   |   |   |
+|1.0   |Anpassung an aktuellen Stand   |Benedikt Hierl   |
 
 
 ## Vision Statement
@@ -17,15 +17,15 @@
 Eine zu Unrecht inhaftierte Gefangene versucht mittels Verstecken im Dunkeln und dem Einsatz von Umgebungsobjekten aus ihrem Gefängnis zu entkommen.
 
 ### Zusammenfassung des Game Design
-Die Geschichte von „The Escapist“ handelt von einem weiblichen Häftling, welche zu Un-recht inhaftiert wurde und deren Hinrichtung naht. Um der Vollstreckung zu entkommen bricht sie aus ihrer Gefängniszelle aus und bahnt sich ihren Weg in die Freiheit. Hierbei ist sie allerlei Gefahren ausgesetzt und begegnet vielen feindseligen Zeitgenossen, die es zu umgehen gilt. Das Spiel ist in der Art gegenüber anderen Spielen einzigartig, als dass es nicht versucht in altgewohnter Manier alle Hindernisse mittels Waffengewalt und Präsenz zu beseitigen - wie es beispielsweise ein Serious Sam tut - sondern indem Konfrontationen mit feindlichen Figuren tunlichst vermieden werden müssen.
+Die Geschichte von „The Escapist“ handelt von einem weiblichen Häftling, welche zu Unrecht inhaftiert wurde und deren Hinrichtung naht. Um der Vollstreckung zu entkommen bricht sie aus ihrer Gefängniszelle aus und bahnt sich ihren Weg in die Freiheit. Hierbei ist sie allerlei Gefahren ausgesetzt und begegnet vielen feindseligen Zeitgenossen, die es zu umgehen gilt. Das Spiel ist in der Art gegenüber anderen Spielen einzigartig, als dass es nicht versucht in altgewohnter Manier alle Hindernisse mittels Waffengewalt und Präsenz zu beseitigen - wie es beispielsweise ein Serious Sam tut - sondern indem Konfrontationen mit feindlichen Figuren tunlichst vermieden werden müssen.
 
-Darum ist es nicht möglich Waffen einsetzen, sondern der Spieler muss gezielt - durch die Anwendung von (leisen) Bewegungsmustern, der Nutzung von Schatten und der Umgebung - versuchen Hindernissen und feindlichen Spielfiguren aus dem Weg zu gehen. Er muss sich permanent über seine getroffenen Bewegungsmuster und (Fehl-)Entscheidungen bewusst sein. So sind beispielsweise schnelle, oder springende Bewegungen auf hartem Untergrund nicht empfehlenswert, da hierbei Lärm erzeugt wird, was feindliche Charaktere (wie z.B. Wachen) hellhörig und nach der Ursache des Geräuschs nachgehen lässt. Bewegungen auf Holz oder Stein verhalten sich anders als Bewegungen auf Moos oder Erde.
+Darum ist es nicht möglich Waffen einsetzen, sondern der Spieler muss gezielt - durch die Anwendung von (leisen) Bewegungsmustern, der Nutzung von Schatten und der Umgebung - versuchen Hindernissen und feindlichen Spielfiguren aus dem Weg zu gehen. Er muss sich permanent über seine getroffenen Bewegungsmuster und (Fehl-)Entscheidungen bewusst sein. So sind beispielsweise schnelle, oder springende Bewegungen nicht empfehlenswert, da hierbei Lärm erzeugt wird, was feindliche Charaktere (wie z.B. Wachen) hellhörig und nach der Ursache des Geräuschs nachgehen lässt.
 
-Die Spielmechanik besteht aus Elementen der Bewegung, wie Laufen, Schleichen, Ducken sowie Elementen der Interaktion mit Umgebungsobjekten. Bedingt durch die Unterteilung des Spielgeschehens in schlauchartige Levels erlangt der Spieler einen Fortschritt wenn er lebendig den nächsten Level erreicht. Kernmechanik des Spiels ist das Verstecken, die abge-leitete sekundäre Mechanik ist die Interaktion mit der Umgebung, wie dem Lösen von Rät-seln.  Der Spieler wird also am ehesten das Ende eines Levels erreichen, wenn er sich leise bewegt und im Dunkeln bleibt, gemäß der Devise „Lauern, beobachten, umgehen“.
+Die Spielmechanik besteht aus Elementen der Bewegung, wie Laufen, Schleichen, Ducken sowie Elementen der Interaktion mit Umgebungsobjekten. Bedingt durch die Unterteilung des Spielgeschehens in schlauchartige Levels erlangt der Spieler einen Fortschritt wenn er lebendig den nächsten Level erreicht. Kernmechanik des Spiels ist das Verstecken, die abgeleitete sekundäre Mechanik ist die Interaktion mit der Umgebung, wie dem Lösen von Rät-seln.  Der Spieler wird also am ehesten das Ende eines Levels erreichen, wenn er sich leise bewegt und im Dunkeln bleibt, gemäß der Devise „Lauern, beobachten, umgehen“.
 
-Was das Spielsetting anbelangt, so ist weder eine genaue geographische noch eine genaue zeitliche Eingrenzung möglich, da es sich in unserem Spiel um eine fiktive Welt handelt. Merkmale dieser Umgebung sind mittelalterliches Flair, welches durch Steampunk und di-verse Fantasy-Elemente geprägt ist. Bedingt durch das starke mittelalterliche Flair sind Sze-nerien wie eine Kathedrale, ein Kerker, oder eine Waschküche angedacht. Diese Szenerien werden von Figuren bewacht, die dem Spieler feindlich gesinnt sind. Diese Figuren sind sowohl organischen, als auch rein fiktiven Ursprungs.
+Was das Spielsetting anbelangt, so ist weder eine genaue geographische noch eine genaue zeitliche Eingrenzung möglich, da es sich in unserem Spiel um eine fiktive Welt handelt. Merkmale dieser Umgebung sind mittelalterliches Flair, welches durch Steampunk und diverse Fantasy-Elemente geprägt ist. Diese Szenerien werden von Figuren bewacht, die dem Spieler feindlich gesinnt sind. Diese Figuren sind sowohl organischen, als auch rein fiktiven Ursprungs.
 
-Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass das Spiel - bedingt durch eine dunkle, düstere Atmosphäre - sowohl visuell als auch auditiv beim Spieler ein Gefühl der permanenten Angst und Anspannung hervorrufen soll. So soll beim Spieler, wenn er von einer feindlichen Person entdeckt wurde, ein Gefühl des Ertappt-Seins auftre-ten und es soll hierbei - hervorgerufen durch eine anschließende Verfolgung durch die feindliche Person - ein Gefühl der Hast entstehen. Trotz der Möglichkeit des Versteckens im Dunklen soll der Spieler nicht das Gefühl haben, dass er in dieser gänzlich unsichtbar sei und dort von den feindlichen Personen nicht aufgefunden werden könne. Eine ständige Anspannung beim Spieler wird also angestrebt. Der Look des Spiels ist an die Spiele der Thief-Reihe angelehnt,  insbesondere aber an die Doom3-Modifikation ["Dark Mod"](http://www.thedarkmod.com/main/), zu welcher nachfolgend Bilder angefügt sind. 
+Betrachtet man den Aspekt des „Look & Feel“ so lässt sich sagen, dass das Spiel - bedingt durch eine dunkle, düstere Atmosphäre - sowohl visuell als auch auditiv beim Spieler ein Gefühl der permanenten Angst und Anspannung hervorrufen soll. So soll beim Spieler, wenn er von einer feindlichen Person entdeckt wurde, ein Gefühl des Ertappt-Seins auftreten und es soll hierbei - hervorgerufen durch eine anschließende Verfolgung durch die feindliche Person - ein Gefühl der Hast entstehen. Trotz der Möglichkeit des Versteckens im Dunklen soll der Spieler nicht das Gefühl haben, dass er in dieser gänzlich unsichtbar sei und dort von den feindlichen Personen nicht aufgefunden werden könne. Eine ständige Anspannung beim Spieler wird also angestrebt. Der Look des Spiels ist an die Spiele der Thief-Reihe angelehnt,  insbesondere aber an die Doom3-Modifikation ["Dark Mod"](http://www.thedarkmod.com/main/), zu welcher nachfolgend Bilder angefügt sind. 
 
 [Dungeon](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/generic_design/image_1.jpg)
 
@@ -50,6 +50,7 @@ Minimalanforderungen:
 |Speicherplatz   |4GB   |
 |Grafikkarten-RAM   |512MB   |
 |Grafikkarte   |NVIDIA GeForce GTX 650 / ATI Radeon HD 6850   |
+|Auflösung| 1920x0180@60Hz|
 |Sound   |DirectX 11 - kompatibel   |
 |Sonstige   |Installation von .NET 4 Framework   |
 
@@ -62,6 +63,7 @@ Empfohlene Anforderungen:
 |Speicherplatz   |4GB   |
 |Grafikkarten-RAM   |1GB   |
 |Grafikkarte   |NVIDIA GeForce GTX 960 / ATI Radeon HD R9-280X   |
+|Auflösung| 1920x0180@60Hz|
 |Sound   |DirectX 11 - kompatibel   |
 |Sonstige   |Installation von .NET 4 Framework   |
 
@@ -72,6 +74,7 @@ Empfohlene Anforderungen:
 Kernmechanik
 
 ## Spielobjekte
+Objekte wurden durch die überwiegende Nutzung von Assets zur Verfügung gestellt.
 ### Ressourcen
 Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigkeitsgrades)
 ### Level 1
@@ -83,8 +86,6 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 [Level 1 - Gefängniszelle - Stil 3](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_4.jpg)
 
 [Level 1 - Gefängnisflur](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Prison_2.jpg)
-
-[Level 1 - Wäscheschacht](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Laundry_tunnel.jpg)
 
 [Level 1 - Sketch](https://github.com/PSMGGamesSS2015/PSMG_SS_2015_The_Escapist/blob/master/PSMG_SS_2015_The_Escapist/wiki-files/images/level_1/Level_1_Sketch.jpg)
 
@@ -107,8 +108,7 @@ Lebenspunkte (regenerativ, je nach Zeitintervall in Abhängigkeit des Schwierigk
 #### Figuren
 |Figur  |Bereits implementiert?|
 |---|---|
-|Wache (betrunken)|nein |
-|Superwache (nicht betrunken)  |ja |
+|Wache |ja |
 
 ### Level 2
 ##### Vorlagen
