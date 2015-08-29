@@ -18,6 +18,8 @@ Die nachfolgenden Punkte sind nach ihrer Wichtigkeit der Implementierung absteig
 
 * Als Spieler möchte ich mich selbst sehen, wenn ich nach unten blicke
 
+* Als Spieler möchte ich Schlösser knacken können
+
 * Als Spieler möchte ich Gegenstände werfen
  * Um Gegner abzulenken
 
